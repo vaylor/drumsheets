@@ -257,14 +257,21 @@
    "legacy": true
   },
   {
-   "title": "clockwise",
+   "title": "Clockwise",
    "subtitle": "",
    "className": "Snare",
-   "version": "",
-   "updated": "2026-01-07",
-   "tags": [],
-   "path": "PDF/Snare/clockwise.pdf",
-   "legacy": true
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "snare-solo",
+    "odd-meter",
+    "flams",
+    "rolls",
+    "stick-on-stick",
+    "dynamics",
+    "snare"
+   ],
+   "path": "PDF/Snare/clockwise.pdf"
   },
   {
    "title": "codetojoy",
