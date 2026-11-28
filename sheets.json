@@ -116,14 +116,21 @@
    "legacy": true
   },
   {
-   "title": "cymbalpatterns",
-   "subtitle": "",
+   "title": "Cymbal Patterns",
+   "subtitle": "Ride Cymbal and Hi-Hat",
    "className": "Funk",
-   "version": "",
-   "updated": "2025-08-22",
-   "tags": [],
-   "path": "PDF/Funk/cymbalpatterns.pdf",
-   "legacy": true
+   "version": "1.1",
+   "updated": "2026-11-28",
+   "tags": [
+    "ride-cymbal",
+    "bell",
+    "hi-hat",
+    "sixteenth-notes",
+    "ghost-notes",
+    "rock-grooves",
+    "funk"
+   ],
+   "path": "PDF/Funk/cymbalpatterns.pdf"
   },
   {
    "title": "doublesixteenths",
