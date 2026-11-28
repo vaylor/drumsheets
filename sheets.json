@@ -1,0 +1,503 @@
+{
+ "built": "2026-11-28",
+ "sheets": [
+  {
+   "title": "3-VOICE-COMPING",
+   "subtitle": "",
+   "className": "Chop Shop",
+   "version": "",
+   "updated": "2025-08-22",
+   "tags": [],
+   "path": "PDF/ChopShop/3-VOICE-COMPING.pdf",
+   "legacy": true
+  },
+  {
+   "title": "Cross-Rhythms",
+   "subtitle": "",
+   "className": "Chop Shop",
+   "version": "1.0",
+   "updated": "2026-09-04",
+   "tags": [
+    "cross-rhythms",
+    "accents",
+    "sticking",
+    "odd-groupings",
+    "polyrhythm",
+    "chop-shop"
+   ],
+   "path": "PDF/ChopShop/crossrhythms.pdf"
+  },
+  {
+   "title": "Fusion Fill",
+   "subtitle": "",
+   "className": "Chop Shop",
+   "version": "1.0",
+   "updated": "2026-09-04",
+   "tags": [
+    "fusion-fill",
+    "fills",
+    "orchestration",
+    "odd-meter",
+    "cross-rhythms",
+    "chop-shop"
+   ],
+   "path": "PDF/ChopShop/fusionfill.pdf"
+  },
+  {
+   "title": "Odd Groupings",
+   "subtitle": "",
+   "className": "Chop Shop",
+   "version": "1.0",
+   "updated": "2026-09-05",
+   "tags": [
+    "odd-groupings",
+    "fills",
+    "tihai",
+    "cross-rhythms",
+    "orchestration",
+    "chop-shop"
+   ],
+   "path": "PDF/ChopShop/oddgroupings.pdf"
+  },
+  {
+   "title": "Bo Diddley Beat",
+   "subtitle": "",
+   "className": "Click",
+   "version": "1.0",
+   "updated": "2026-09-04",
+   "tags": [
+    "groove",
+    "clave",
+    "floor-tom",
+    "click"
+   ],
+   "path": "PDF/Click/bodiddley.pdf"
+  },
+  {
+   "title": "Train Beat",
+   "subtitle": "Two Beat",
+   "className": "Click",
+   "version": "3.2",
+   "updated": "2026-09-04",
+   "tags": [
+    "train-beat",
+    "two-beat",
+    "country",
+    "rockabilly",
+    "brushes",
+    "click"
+   ],
+   "path": "PDF/Click/trainbeatfull.pdf"
+  },
+  {
+   "title": "bellpatterns",
+   "subtitle": "",
+   "className": "Double Bass",
+   "version": "",
+   "updated": "2025-08-22",
+   "tags": [],
+   "path": "PDF/DoubleBass/bellpatterns.pdf",
+   "legacy": true
+  },
+  {
+   "title": "bellpatterns",
+   "subtitle": "",
+   "className": "Funk",
+   "version": "",
+   "updated": "2026-05-02",
+   "tags": [],
+   "path": "PDF/Funk/bellpatterns.pdf",
+   "legacy": true
+  },
+  {
+   "title": "cymbalpatterns",
+   "subtitle": "",
+   "className": "Funk",
+   "version": "",
+   "updated": "2025-08-22",
+   "tags": [],
+   "path": "PDF/Funk/cymbalpatterns.pdf",
+   "legacy": true
+  },
+  {
+   "title": "doublesixteenths",
+   "subtitle": "",
+   "className": "Funk",
+   "version": "",
+   "updated": "2025-08-22",
+   "tags": [],
+   "path": "PDF/Funk/doublesixteenths.pdf",
+   "legacy": true
+  },
+  {
+   "title": "doubletime",
+   "subtitle": "",
+   "className": "Funk",
+   "version": "",
+   "updated": "2025-08-22",
+   "tags": [],
+   "path": "PDF/Funk/doubletime.pdf",
+   "legacy": true
+  },
+  {
+   "title": "halftime",
+   "subtitle": "",
+   "className": "Funk",
+   "version": "",
+   "updated": "2025-08-22",
+   "tags": [],
+   "path": "PDF/Funk/halftime.pdf",
+   "legacy": true
+  },
+  {
+   "title": "halftimegrooves",
+   "subtitle": "",
+   "className": "Funk",
+   "version": "",
+   "updated": "2025-08-22",
+   "tags": [],
+   "path": "PDF/Funk/halftimegrooves.pdf",
+   "legacy": true
+  },
+  {
+   "title": "running",
+   "subtitle": "",
+   "className": "Funk",
+   "version": "",
+   "updated": "2025-08-22",
+   "tags": [],
+   "path": "PDF/Funk/running.pdf",
+   "legacy": true
+  },
+  {
+   "title": "allrise",
+   "subtitle": "",
+   "className": "Snare",
+   "version": "",
+   "updated": "2025-08-23",
+   "tags": [],
+   "path": "PDF/Snare/allrise.pdf",
+   "legacy": true
+  },
+  {
+   "title": "beattheheat",
+   "subtitle": "",
+   "className": "Snare",
+   "version": "",
+   "updated": "2025-08-23",
+   "tags": [],
+   "path": "PDF/Snare/beattheheat.pdf",
+   "legacy": true
+  },
+  {
+   "title": "bluetiful",
+   "subtitle": "",
+   "className": "Snare",
+   "version": "",
+   "updated": "2025-08-23",
+   "tags": [],
+   "path": "PDF/Snare/bluetiful.pdf",
+   "legacy": true
+  },
+  {
+   "title": "clockwise",
+   "subtitle": "",
+   "className": "Snare",
+   "version": "",
+   "updated": "2026-01-07",
+   "tags": [],
+   "path": "PDF/Snare/clockwise.pdf",
+   "legacy": true
+  },
+  {
+   "title": "codetojoy",
+   "subtitle": "",
+   "className": "Snare",
+   "version": "",
+   "updated": "2025-08-23",
+   "tags": [],
+   "path": "PDF/Snare/codetojoy.pdf",
+   "legacy": true
+  },
+  {
+   "title": "dicersnares",
+   "subtitle": "",
+   "className": "Snare",
+   "version": "",
+   "updated": "2025-08-23",
+   "tags": [],
+   "path": "PDF/Snare/dicersnares.pdf",
+   "legacy": true
+  },
+  {
+   "title": "dontsleeponit",
+   "subtitle": "",
+   "className": "Snare",
+   "version": "",
+   "updated": "2025-08-23",
+   "tags": [],
+   "path": "PDF/Snare/dontsleeponit.pdf",
+   "legacy": true
+  },
+  {
+   "title": "doubledown",
+   "subtitle": "",
+   "className": "Snare",
+   "version": "",
+   "updated": "2025-08-23",
+   "tags": [],
+   "path": "PDF/Snare/doubledown.pdf",
+   "legacy": true
+  },
+  {
+   "title": "driveforfive",
+   "subtitle": "",
+   "className": "Snare",
+   "version": "",
+   "updated": "2025-08-23",
+   "tags": [],
+   "path": "PDF/Snare/driveforfive.pdf",
+   "legacy": true
+  },
+  {
+   "title": "feedtheneed",
+   "subtitle": "",
+   "className": "Snare",
+   "version": "",
+   "updated": "2025-08-23",
+   "tags": [],
+   "path": "PDF/Snare/feedtheneed.pdf",
+   "legacy": true
+  },
+  {
+   "title": "gowiththeflow",
+   "subtitle": "",
+   "className": "Snare",
+   "version": "",
+   "updated": "2025-08-23",
+   "tags": [],
+   "path": "PDF/Snare/gowiththeflow.pdf",
+   "legacy": true
+  },
+  {
+   "title": "half_half",
+   "subtitle": "",
+   "className": "Snare",
+   "version": "",
+   "updated": "2025-08-23",
+   "tags": [],
+   "path": "PDF/Snare/half_half.pdf",
+   "legacy": true
+  },
+  {
+   "title": "honorroll",
+   "subtitle": "",
+   "className": "Snare",
+   "version": "",
+   "updated": "2025-08-23",
+   "tags": [],
+   "path": "PDF/Snare/honorroll.pdf",
+   "legacy": true
+  },
+  {
+   "title": "hopeonthehorizon",
+   "subtitle": "",
+   "className": "Snare",
+   "version": "",
+   "updated": "2025-08-23",
+   "tags": [],
+   "path": "PDF/Snare/hopeonthehorizon.pdf",
+   "legacy": true
+  },
+  {
+   "title": "hopscotch",
+   "subtitle": "",
+   "className": "Snare",
+   "version": "",
+   "updated": "2025-08-23",
+   "tags": [],
+   "path": "PDF/Snare/hopscotch.pdf",
+   "legacy": true
+  },
+  {
+   "title": "hourglass",
+   "subtitle": "",
+   "className": "Snare",
+   "version": "",
+   "updated": "2025-08-23",
+   "tags": [],
+   "path": "PDF/Snare/hourglass.pdf",
+   "legacy": true
+  },
+  {
+   "title": "jumpingjacks",
+   "subtitle": "",
+   "className": "Snare",
+   "version": "",
+   "updated": "2025-08-23",
+   "tags": [],
+   "path": "PDF/Snare/jumpingjacks.pdf",
+   "legacy": true
+  },
+  {
+   "title": "magichat",
+   "subtitle": "",
+   "className": "Snare",
+   "version": "",
+   "updated": "2025-08-23",
+   "tags": [],
+   "path": "PDF/Snare/magichat.pdf",
+   "legacy": true
+  },
+  {
+   "title": "maize",
+   "subtitle": "",
+   "className": "Snare",
+   "version": "",
+   "updated": "2025-10-06",
+   "tags": [],
+   "path": "PDF/Snare/maize.pdf",
+   "legacy": true
+  },
+  {
+   "title": "Marbles",
+   "subtitle": "",
+   "className": "Snare",
+   "version": "",
+   "updated": "2025-08-23",
+   "tags": [],
+   "path": "PDF/Snare/Marbles.pdf",
+   "legacy": true
+  },
+  {
+   "title": "midnightdreams",
+   "subtitle": "",
+   "className": "Snare",
+   "version": "",
+   "updated": "2025-08-23",
+   "tags": [],
+   "path": "PDF/Snare/midnightdreams.pdf",
+   "legacy": true
+  },
+  {
+   "title": "pangram",
+   "subtitle": "",
+   "className": "Snare",
+   "version": "",
+   "updated": "2025-08-23",
+   "tags": [],
+   "path": "PDF/Snare/pangram.pdf",
+   "legacy": true
+  },
+  {
+   "title": "riteofway",
+   "subtitle": "",
+   "className": "Snare",
+   "version": "",
+   "updated": "2025-08-23",
+   "tags": [],
+   "path": "PDF/Snare/riteofway.pdf",
+   "legacy": true
+  },
+  {
+   "title": "routestoroots",
+   "subtitle": "",
+   "className": "Snare",
+   "version": "",
+   "updated": "2025-08-23",
+   "tags": [],
+   "path": "PDF/Snare/routestoroots.pdf",
+   "legacy": true
+  },
+  {
+   "title": "sapphire",
+   "subtitle": "",
+   "className": "Snare",
+   "version": "",
+   "updated": "2025-08-23",
+   "tags": [],
+   "path": "PDF/Snare/sapphire.pdf",
+   "legacy": true
+  },
+  {
+   "title": "snowcone",
+   "subtitle": "",
+   "className": "Snare",
+   "version": "",
+   "updated": "2025-08-23",
+   "tags": [],
+   "path": "PDF/Snare/snowcone.pdf",
+   "legacy": true
+  },
+  {
+   "title": "softserve",
+   "subtitle": "",
+   "className": "Snare",
+   "version": "",
+   "updated": "2025-08-23",
+   "tags": [],
+   "path": "PDF/Snare/softserve.pdf",
+   "legacy": true
+  },
+  {
+   "title": "stairstothestars",
+   "subtitle": "",
+   "className": "Snare",
+   "version": "",
+   "updated": "2025-08-23",
+   "tags": [],
+   "path": "PDF/Snare/stairstothestars.pdf",
+   "legacy": true
+  },
+  {
+   "title": "stonesandbones",
+   "subtitle": "",
+   "className": "Snare",
+   "version": "",
+   "updated": "2025-10-08",
+   "tags": [],
+   "path": "PDF/Snare/stonesandbones.pdf",
+   "legacy": true
+  },
+  {
+   "title": "streaming",
+   "subtitle": "",
+   "className": "Snare",
+   "version": "",
+   "updated": "2025-08-23",
+   "tags": [],
+   "path": "PDF/Snare/streaming.pdf",
+   "legacy": true
+  },
+  {
+   "title": "tricksofthetrade",
+   "subtitle": "",
+   "className": "Snare",
+   "version": "",
+   "updated": "2025-08-23",
+   "tags": [],
+   "path": "PDF/Snare/tricksofthetrade.pdf",
+   "legacy": true
+  },
+  {
+   "title": "wheelhouse",
+   "subtitle": "",
+   "className": "Snare",
+   "version": "",
+   "updated": "2026-01-29",
+   "tags": [],
+   "path": "PDF/Snare/wheelhouse.pdf",
+   "legacy": true
+  },
+  {
+   "title": "swissarmytriplets",
+   "subtitle": "",
+   "className": "Technique",
+   "version": "",
+   "updated": "2025-08-23",
+   "tags": [],
+   "path": "PDF/Technique/swissarmytriplets.pdf",
+   "legacy": true
+  }
+ ]
+}

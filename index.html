@@ -12,10 +12,7 @@
             min-height: 100vh;
             padding: 20px;
         }
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-        }
+        .container { max-width: 1200px; margin: 0 auto; }
         h1 {
             color: white;
             text-align: center;
@@ -40,9 +37,7 @@
             border-radius: 50px;
             box-shadow: 0 10px 40px rgba(0,0,0,0.2);
         }
-        .class-section {
-            margin-bottom: 40px;
-        }
+        .class-section { margin-bottom: 40px; }
         .class-header {
             color: white;
             font-size: 1.8em;
@@ -72,26 +67,36 @@
             box-shadow: 0 10px 30px rgba(0,0,0,0.1);
             transition: all 0.3s ease;
             border-top: 3px solid #003087;
+            display: flex;
+            flex-direction: column;
         }
         .sheet-card:hover {
             transform: translateY(-5px);
             box-shadow: 0 15px 40px rgba(0,0,0,0.2);
         }
-        .sheet-icon {
-            font-size: 2em;
-            margin-bottom: 10px;
-        }
+        .sheet-icon { font-size: 2em; margin-bottom: 10px; }
         .sheet-title {
             font-size: 1.1em;
             font-weight: 600;
-            margin-bottom: 12px;
             color: #333;
             word-break: break-word;
         }
-        .sheet-actions {
-            display: flex;
-            gap: 8px;
+        .sheet-subtitle {
+            margin-top: 4px;
+            font-size: 0.92em;
+            color: #555;
+            word-break: break-word;
         }
+        .sheet-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px 14px;
+            margin: 12px 0 14px;
+            font-size: 0.82em;
+            color: #666;
+        }
+        .sheet-meta b { color: #333; font-weight: 600; }
+        .sheet-actions { display: flex; gap: 8px; margin-top: auto; }
         .btn {
             flex: 1;
             padding: 10px;
@@ -107,34 +112,16 @@
             align-items: center;
             justify-content: center;
             gap: 4px;
+            font-family: inherit;
         }
-        .btn-view {
-            background: #003087;
-            color: white;
-        }
-        .btn-view:hover {
-            background: #0055bc;
-        }
-        .btn-download {
-            background: #f0f0f0;
-            color: #333;
-        }
-        .btn-download:hover {
-            background: #e0e0e0;
-        }
-        .btn-share {
-            background: #28a745;
-            color: white;
-        }
-        .btn-share:hover {
-            background: #218838;
-        }
-        .btn:hover {
-            transform: scale(1.05);
-        }
-        .btn-icon {
-            font-size: 1.1em;
-        }
+        .btn-view { background: #003087; color: white; }
+        .btn-view:hover { background: #0055bc; }
+        .btn-download { background: #f0f0f0; color: #333; }
+        .btn-download:hover { background: #e0e0e0; }
+        .btn-share { background: #28a745; color: white; }
+        .btn-share:hover { background: #218838; }
+        .btn:hover { transform: scale(1.05); }
+        .btn-icon { font-size: 1.1em; }
         .stats {
             text-align: center;
             color: white;
@@ -152,7 +139,6 @@
             padding: 40px;
             background: rgba(255,255,255,0.1);
             border-radius: 15px;
-            display: none;
         }
         .toast {
             position: fixed;
@@ -168,18 +154,11 @@
             transition: all 0.3s ease;
             z-index: 1000;
         }
-        .toast.show {
-            transform: translateY(0);
-            opacity: 1;
-        }
+        .toast.show { transform: translateY(0); opacity: 1; }
+        [hidden] { display: none !important; }
         @media (max-width: 768px) {
-            .sheets-grid {
-                grid-template-columns: 1fr;
-            }
-            .btn {
-                font-size: 12px;
-                padding: 8px;
-            }
+            .sheets-grid { grid-template-columns: 1fr; }
+            .btn { font-size: 12px; padding: 8px; }
         }
     </style>
 </head>
@@ -187,247 +166,131 @@
     <div class="container">
         <h1>🥁 Eric's Drum Sheets Library</h1>
         <p class="subtitle">Professional Drum Education Materials</p>
-        
-        <input type="text" 
-               class="search-box" 
-               id="searchBox" 
+
+        <input type="search"
+               class="search-box"
+               id="searchBox"
+               aria-label="Search sheets"
                placeholder="Search sheets... (e.g., 'jazz', 'basic beats', 'fills')">
-        
-        <div id="classGroups">
-            <!-- Class sections will be inserted here by JavaScript -->
-        </div>
-        
-        <div class="no-results" id="noResults">
+
+        <div id="classGroups"></div>
+
+        <div class="no-results" id="noResults" hidden>
             No sheets found matching your search. Try different keywords!
         </div>
-        
+
         <div class="stats">
-            <span id="sheetCount">0</span> drum sheets available across <span id="classCount">0</span> classes | 
+            <span id="sheetCount">0</span> drum sheets available across <span id="classCount">0</span> classes |
             Last updated: <span id="updateTime"></span>
         </div>
     </div>
-    
-    <div class="toast" id="toast">Link copied to clipboard!</div>
-    
-    <script>
-        // PDF files data will be inserted here by the bash script
-        const pdfFiles = [
 
-  {name: '3-VOICE-COMPING', path: 'PDF/ChopShop/3-VOICE-COMPING.pdf', className: 'ChopShop'},
-  {name: 'bellpatterns', path: 'PDF/DoubleBass/bellpatterns.pdf', className: 'DoubleBass'},
-  {name: 'bellpatterns', path: 'PDF/Funk/bellpatterns.pdf', className: 'Funk'},
-  {name: 'cymbalpatterns', path: 'PDF/Funk/cymbalpatterns.pdf', className: 'Funk'},
-  {name: 'doublesixteenths', path: 'PDF/Funk/doublesixteenths.pdf', className: 'Funk'},
-  {name: 'doubletime', path: 'PDF/Funk/doubletime.pdf', className: 'Funk'},
-  {name: 'halftime', path: 'PDF/Funk/halftime.pdf', className: 'Funk'},
-  {name: 'halftimegrooves', path: 'PDF/Funk/halftimegrooves.pdf', className: 'Funk'},
-  {name: 'running', path: 'PDF/Funk/running.pdf', className: 'Funk'},
-  {name: 'Marbles', path: 'PDF/Snare/Marbles.pdf', className: 'Snare'},
-  {name: 'allrise', path: 'PDF/Snare/allrise.pdf', className: 'Snare'},
-  {name: 'beattheheat', path: 'PDF/Snare/beattheheat.pdf', className: 'Snare'},
-  {name: 'bluetiful', path: 'PDF/Snare/bluetiful.pdf', className: 'Snare'},
-  {name: 'clockwise', path: 'PDF/Snare/clockwise.pdf', className: 'Snare'},
-  {name: 'codetojoy', path: 'PDF/Snare/codetojoy.pdf', className: 'Snare'},
-  {name: 'dicersnares', path: 'PDF/Snare/dicersnares.pdf', className: 'Snare'},
-  {name: 'dontsleeponit', path: 'PDF/Snare/dontsleeponit.pdf', className: 'Snare'},
-  {name: 'doubledown', path: 'PDF/Snare/doubledown.pdf', className: 'Snare'},
-  {name: 'driveforfive', path: 'PDF/Snare/driveforfive.pdf', className: 'Snare'},
-  {name: 'feedtheneed', path: 'PDF/Snare/feedtheneed.pdf', className: 'Snare'},
-  {name: 'gowiththeflow', path: 'PDF/Snare/gowiththeflow.pdf', className: 'Snare'},
-  {name: 'half_half', path: 'PDF/Snare/half_half.pdf', className: 'Snare'},
-  {name: 'honorroll', path: 'PDF/Snare/honorroll.pdf', className: 'Snare'},
-  {name: 'hopeonthehorizon', path: 'PDF/Snare/hopeonthehorizon.pdf', className: 'Snare'},
-  {name: 'hopscotch', path: 'PDF/Snare/hopscotch.pdf', className: 'Snare'},
-  {name: 'hourglass', path: 'PDF/Snare/hourglass.pdf', className: 'Snare'},
-  {name: 'jumpingjacks', path: 'PDF/Snare/jumpingjacks.pdf', className: 'Snare'},
-  {name: 'magichat', path: 'PDF/Snare/magichat.pdf', className: 'Snare'},
-  {name: 'maize', path: 'PDF/Snare/maize.pdf', className: 'Snare'},
-  {name: 'midnightdreams', path: 'PDF/Snare/midnightdreams.pdf', className: 'Snare'},
-  {name: 'pangram', path: 'PDF/Snare/pangram.pdf', className: 'Snare'},
-  {name: 'riteofway', path: 'PDF/Snare/riteofway.pdf', className: 'Snare'},
-  {name: 'routestoroots', path: 'PDF/Snare/routestoroots.pdf', className: 'Snare'},
-  {name: 'sapphire', path: 'PDF/Snare/sapphire.pdf', className: 'Snare'},
-  {name: 'snowcone', path: 'PDF/Snare/snowcone.pdf', className: 'Snare'},
-  {name: 'softserve', path: 'PDF/Snare/softserve.pdf', className: 'Snare'},
-  {name: 'stairstothestars', path: 'PDF/Snare/stairstothestars.pdf', className: 'Snare'},
-  {name: 'stonesandbones', path: 'PDF/Snare/stonesandbones.pdf', className: 'Snare'},
-  {name: 'streaming', path: 'PDF/Snare/streaming.pdf', className: 'Snare'},
-  {name: 'tricksofthetrade', path: 'PDF/Snare/tricksofthetrade.pdf', className: 'Snare'},
-  {name: 'wheelhouse', path: 'PDF/Snare/wheelhouse.pdf', className: 'Snare'},
-  {name: 'swissarmytriplets', path: 'PDF/Technique/swissarmytriplets.pdf', className: 'Technique'}
-        ];
-        
-        // Group PDFs by class
-        const pdfsByClass = {};
-        pdfFiles.forEach(pdf => {
-            const className = pdf.className || 'General';
-            if (!pdfsByClass[className]) {
-                pdfsByClass[className] = [];
-            }
-            pdfsByClass[className].push(pdf);
-        });
-        
-        // Sort classes alphabetically
-        const sortedClasses = Object.keys(pdfsByClass).sort();
-        
-        // Generate class sections
+    <div class="toast" id="toast">Link copied to clipboard!</div>
+
+    <script>
+        // Filled in by .github/scripts/build_site.py from each sheet's README.md
+        const LIBRARY = {"built": "2026-11-28", "sheets": [{"title": "3-VOICE-COMPING", "subtitle": "", "className": "Chop Shop", "version": "", "updated": "2025-08-22", "tags": [], "path": "PDF/ChopShop/3-VOICE-COMPING.pdf", "legacy": true}, {"title": "Cross-Rhythms", "subtitle": "", "className": "Chop Shop", "version": "1.0", "updated": "2026-09-04", "tags": ["cross-rhythms", "accents", "sticking", "odd-groupings", "polyrhythm", "chop-shop"], "path": "PDF/ChopShop/crossrhythms.pdf"}, {"title": "Fusion Fill", "subtitle": "", "className": "Chop Shop", "version": "1.0", "updated": "2026-09-04", "tags": ["fusion-fill", "fills", "orchestration", "odd-meter", "cross-rhythms", "chop-shop"], "path": "PDF/ChopShop/fusionfill.pdf"}, {"title": "Odd Groupings", "subtitle": "", "className": "Chop Shop", "version": "1.0", "updated": "2026-09-05", "tags": ["odd-groupings", "fills", "tihai", "cross-rhythms", "orchestration", "chop-shop"], "path": "PDF/ChopShop/oddgroupings.pdf"}, {"title": "Bo Diddley Beat", "subtitle": "", "className": "Click", "version": "1.0", "updated": "2026-09-04", "tags": ["groove", "clave", "floor-tom", "click"], "path": "PDF/Click/bodiddley.pdf"}, {"title": "Train Beat", "subtitle": "Two Beat", "className": "Click", "version": "3.2", "updated": "2026-09-04", "tags": ["train-beat", "two-beat", "country", "rockabilly", "brushes", "click"], "path": "PDF/Click/trainbeatfull.pdf"}, {"title": "bellpatterns", "subtitle": "", "className": "Double Bass", "version": "", "updated": "2025-08-22", "tags": [], "path": "PDF/DoubleBass/bellpatterns.pdf", "legacy": true}, {"title": "bellpatterns", "subtitle": "", "className": "Funk", "version": "", "updated": "2026-05-02", "tags": [], "path": "PDF/Funk/bellpatterns.pdf", "legacy": true}, {"title": "cymbalpatterns", "subtitle": "", "className": "Funk", "version": "", "updated": "2025-08-22", "tags": [], "path": "PDF/Funk/cymbalpatterns.pdf", "legacy": true}, {"title": "doublesixteenths", "subtitle": "", "className": "Funk", "version": "", "updated": "2025-08-22", "tags": [], "path": "PDF/Funk/doublesixteenths.pdf", "legacy": true}, {"title": "doubletime", "subtitle": "", "className": "Funk", "version": "", "updated": "2025-08-22", "tags": [], "path": "PDF/Funk/doubletime.pdf", "legacy": true}, {"title": "halftime", "subtitle": "", "className": "Funk", "version": "", "updated": "2025-08-22", "tags": [], "path": "PDF/Funk/halftime.pdf", "legacy": true}, {"title": "halftimegrooves", "subtitle": "", "className": "Funk", "version": "", "updated": "2025-08-22", "tags": [], "path": "PDF/Funk/halftimegrooves.pdf", "legacy": true}, {"title": "running", "subtitle": "", "className": "Funk", "version": "", "updated": "2025-08-22", "tags": [], "path": "PDF/Funk/running.pdf", "legacy": true}, {"title": "allrise", "subtitle": "", "className": "Snare", "version": "", "updated": "2025-08-23", "tags": [], "path": "PDF/Snare/allrise.pdf", "legacy": true}, {"title": "beattheheat", "subtitle": "", "className": "Snare", "version": "", "updated": "2025-08-23", "tags": [], "path": "PDF/Snare/beattheheat.pdf", "legacy": true}, {"title": "bluetiful", "subtitle": "", "className": "Snare", "version": "", "updated": "2025-08-23", "tags": [], "path": "PDF/Snare/bluetiful.pdf", "legacy": true}, {"title": "clockwise", "subtitle": "", "className": "Snare", "version": "", "updated": "2026-01-07", "tags": [], "path": "PDF/Snare/clockwise.pdf", "legacy": true}, {"title": "codetojoy", "subtitle": "", "className": "Snare", "version": "", "updated": "2025-08-23", "tags": [], "path": "PDF/Snare/codetojoy.pdf", "legacy": true}, {"title": "dicersnares", "subtitle": "", "className": "Snare", "version": "", "updated": "2025-08-23", "tags": [], "path": "PDF/Snare/dicersnares.pdf", "legacy": true}, {"title": "dontsleeponit", "subtitle": "", "className": "Snare", "version": "", "updated": "2025-08-23", "tags": [], "path": "PDF/Snare/dontsleeponit.pdf", "legacy": true}, {"title": "doubledown", "subtitle": "", "className": "Snare", "version": "", "updated": "2025-08-23", "tags": [], "path": "PDF/Snare/doubledown.pdf", "legacy": true}, {"title": "driveforfive", "subtitle": "", "className": "Snare", "version": "", "updated": "2025-08-23", "tags": [], "path": "PDF/Snare/driveforfive.pdf", "legacy": true}, {"title": "feedtheneed", "subtitle": "", "className": "Snare", "version": "", "updated": "2025-08-23", "tags": [], "path": "PDF/Snare/feedtheneed.pdf", "legacy": true}, {"title": "gowiththeflow", "subtitle": "", "className": "Snare", "version": "", "updated": "2025-08-23", "tags": [], "path": "PDF/Snare/gowiththeflow.pdf", "legacy": true}, {"title": "half_half", "subtitle": "", "className": "Snare", "version": "", "updated": "2025-08-23", "tags": [], "path": "PDF/Snare/half_half.pdf", "legacy": true}, {"title": "honorroll", "subtitle": "", "className": "Snare", "version": "", "updated": "2025-08-23", "tags": [], "path": "PDF/Snare/honorroll.pdf", "legacy": true}, {"title": "hopeonthehorizon", "subtitle": "", "className": "Snare", "version": "", "updated": "2025-08-23", "tags": [], "path": "PDF/Snare/hopeonthehorizon.pdf", "legacy": true}, {"title": "hopscotch", "subtitle": "", "className": "Snare", "version": "", "updated": "2025-08-23", "tags": [], "path": "PDF/Snare/hopscotch.pdf", "legacy": true}, {"title": "hourglass", "subtitle": "", "className": "Snare", "version": "", "updated": "2025-08-23", "tags": [], "path": "PDF/Snare/hourglass.pdf", "legacy": true}, {"title": "jumpingjacks", "subtitle": "", "className": "Snare", "version": "", "updated": "2025-08-23", "tags": [], "path": "PDF/Snare/jumpingjacks.pdf", "legacy": true}, {"title": "magichat", "subtitle": "", "className": "Snare", "version": "", "updated": "2025-08-23", "tags": [], "path": "PDF/Snare/magichat.pdf", "legacy": true}, {"title": "maize", "subtitle": "", "className": "Snare", "version": "", "updated": "2025-10-06", "tags": [], "path": "PDF/Snare/maize.pdf", "legacy": true}, {"title": "Marbles", "subtitle": "", "className": "Snare", "version": "", "updated": "2025-08-23", "tags": [], "path": "PDF/Snare/Marbles.pdf", "legacy": true}, {"title": "midnightdreams", "subtitle": "", "className": "Snare", "version": "", "updated": "2025-08-23", "tags": [], "path": "PDF/Snare/midnightdreams.pdf", "legacy": true}, {"title": "pangram", "subtitle": "", "className": "Snare", "version": "", "updated": "2025-08-23", "tags": [], "path": "PDF/Snare/pangram.pdf", "legacy": true}, {"title": "riteofway", "subtitle": "", "className": "Snare", "version": "", "updated": "2025-08-23", "tags": [], "path": "PDF/Snare/riteofway.pdf", "legacy": true}, {"title": "routestoroots", "subtitle": "", "className": "Snare", "version": "", "updated": "2025-08-23", "tags": [], "path": "PDF/Snare/routestoroots.pdf", "legacy": true}, {"title": "sapphire", "subtitle": "", "className": "Snare", "version": "", "updated": "2025-08-23", "tags": [], "path": "PDF/Snare/sapphire.pdf", "legacy": true}, {"title": "snowcone", "subtitle": "", "className": "Snare", "version": "", "updated": "2025-08-23", "tags": [], "path": "PDF/Snare/snowcone.pdf", "legacy": true}, {"title": "softserve", "subtitle": "", "className": "Snare", "version": "", "updated": "2025-08-23", "tags": [], "path": "PDF/Snare/softserve.pdf", "legacy": true}, {"title": "stairstothestars", "subtitle": "", "className": "Snare", "version": "", "updated": "2025-08-23", "tags": [], "path": "PDF/Snare/stairstothestars.pdf", "legacy": true}, {"title": "stonesandbones", "subtitle": "", "className": "Snare", "version": "", "updated": "2025-10-08", "tags": [], "path": "PDF/Snare/stonesandbones.pdf", "legacy": true}, {"title": "streaming", "subtitle": "", "className": "Snare", "version": "", "updated": "2025-08-23", "tags": [], "path": "PDF/Snare/streaming.pdf", "legacy": true}, {"title": "tricksofthetrade", "subtitle": "", "className": "Snare", "version": "", "updated": "2025-08-23", "tags": [], "path": "PDF/Snare/tricksofthetrade.pdf", "legacy": true}, {"title": "wheelhouse", "subtitle": "", "className": "Snare", "version": "", "updated": "2026-01-29", "tags": [], "path": "PDF/Snare/wheelhouse.pdf", "legacy": true}, {"title": "swissarmytriplets", "subtitle": "", "className": "Technique", "version": "", "updated": "2025-08-23", "tags": [], "path": "PDF/Technique/swissarmytriplets.pdf", "legacy": true}]} || { built: '', sheets: [] };
+
+        const dateFmt = new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+        const formatDate = (iso) => iso ? dateFmt.format(new Date(iso + 'T00:00:00Z')) : '—';
+
+        const el = (tag, cls, text) => {
+            const e = document.createElement(tag);
+            if (cls) e.className = cls;
+            if (text != null) e.textContent = text;
+            return e;
+        };
+
+        const byClass = new Map();
+        for (const sheet of LIBRARY.sheets) {
+            if (!byClass.has(sheet.className)) byClass.set(sheet.className, []);
+            byClass.get(sheet.className).push(sheet);
+        }
+        const classNames = [...byClass.keys()].sort((a, b) => a.localeCompare(b));
+
+        document.getElementById('sheetCount').textContent = LIBRARY.sheets.length;
+        document.getElementById('classCount').textContent = classNames.length;
+        document.getElementById('updateTime').textContent = formatDate(LIBRARY.built);
+
+        const baseUrl = window.location.origin + window.location.pathname.replace(/\/[^\/]*$/, '/');
         const classGroups = document.getElementById('classGroups');
-        const sheetCount = document.getElementById('sheetCount');
-        const classCount = document.getElementById('classCount');
-        const updateTime = document.getElementById('updateTime');
-        const noResults = document.getElementById('noResults');
         const toast = document.getElementById('toast');
-        
-        // Set stats
-        updateTime.textContent = new Date().toLocaleString('en-US', {
-            month: 'short',
-            day: 'numeric',
-            year: 'numeric',
-            hour: 'numeric',
-            minute: '2-digit',
-            hour12: true
-        });
-        sheetCount.textContent = pdfFiles.length;
-        classCount.textContent = sortedClasses.length;
-        
-        // Create sections for each class
-        sortedClasses.forEach(className => {
-            const section = document.createElement('div');
-            section.className = 'class-section';
-            section.dataset.class = className.toLowerCase();
-            
-            // Create header
-            const header = document.createElement('h2');
-            header.className = 'class-header';
-            header.innerHTML = `
-                📚 ${className}
-                <span class="class-count">${pdfsByClass[className].length} sheets</span>
-            `;
-            section.appendChild(header);
-            
-            // Create grid for this class
-            const grid = document.createElement('div');
-            grid.className = 'sheets-grid';
-            
-            // Sort PDFs within class alphabetically
-            pdfsByClass[className].sort((a, b) => a.name.localeCompare(b.name));
-            
-            // Create cards for each PDF in this class
-            pdfsByClass[className].forEach(pdf => {
-                const card = document.createElement('div');
-                card.className = 'sheet-card';
-                card.dataset.name = pdf.name.toLowerCase();
-                card.dataset.class = className.toLowerCase();
-                
-                // Generate full URL for sharing
-                const baseUrl = window.location.origin + window.location.pathname.replace(/\/[^\/]*$/, '/');
-                const fullPdfUrl = baseUrl + pdf.path;
-                
-                card.innerHTML = `
-                    <div class="sheet-icon">📄</div>
-                    <div class="sheet-title">${pdf.name}</div>
-                    <div class="sheet-actions">
-                        <a href="${pdf.path}" target="_blank" class="btn btn-view">
-                            <span class="btn-icon">👁️</span> View
-                        </a>
-                        <a href="${pdf.path}" download class="btn btn-download">
-                            <span class="btn-icon">⬇️</span> Save
-                        </a>
-                        <button class="btn btn-share" onclick="shareSheet('${pdf.name}', '${fullPdfUrl}')">
-                            <span class="btn-icon">📧</span> Share
-                        </button>
-                    </div>
-                `;
-                
-                grid.appendChild(card);
-            });
-            
-            section.appendChild(grid);
-            classGroups.appendChild(section);
-        });
-        
-        // Share functionality
-        window.shareSheet = function(sheetName, sheetUrl) {
+
+        for (const className of classNames) {
+            const sheets = byClass.get(className).sort((a, b) => a.title.localeCompare(b.title));
+            const section = el('section', 'class-section');
+            const header = el('h2', 'class-header', '📚 ' + className + ' ');
+            header.append(el('span', 'class-count', sheets.length + (sheets.length === 1 ? ' sheet' : ' sheets')));
+            section.append(header);
+
+            const grid = el('div', 'sheets-grid');
+            for (const sheet of sheets) {
+                const card = el('article', 'sheet-card');
+                card.dataset.search = [sheet.title, sheet.subtitle, className, ...(sheet.tags || [])].join(' ').toLowerCase();
+
+                card.append(el('div', 'sheet-icon', '📄'), el('div', 'sheet-title', sheet.title));
+                if (sheet.subtitle) card.append(el('div', 'sheet-subtitle', sheet.subtitle));
+
+                const meta = el('div', 'sheet-meta');
+                const version = el('span', null, 'Version ');
+                version.append(el('b', null, sheet.version || '—'));
+                const updated = el('span', null, 'Updated ');
+                updated.append(el('b', null, formatDate(sheet.updated)));
+                meta.append(version, updated);
+                card.append(meta);
+
+                const url = baseUrl + sheet.path.split('/').map(encodeURIComponent).join('/');
+                const actions = el('div', 'sheet-actions');
+                const view = el('a', 'btn btn-view');
+                view.href = url; view.target = '_blank'; view.rel = 'noopener';
+                view.append(el('span', 'btn-icon', '👁️'), ' View');
+                const save = el('a', 'btn btn-download');
+                save.href = url; save.download = '';
+                save.append(el('span', 'btn-icon', '⬇️'), ' Save');
+                const share = el('button', 'btn btn-share');
+                share.type = 'button';
+                share.append(el('span', 'btn-icon', '📧'), ' Share');
+                share.addEventListener('click', () => shareSheet(sheet.title, url));
+                actions.append(view, save, share);
+                card.append(actions);
+                grid.append(card);
+            }
+            section.append(grid);
+            classGroups.append(section);
+        }
+
+        function shareSheet(sheetName, sheetUrl) {
             const subject = encodeURIComponent(`Check out this drum sheet: ${sheetName}`);
             const body = encodeURIComponent(`Hey!\n\nI thought you might be interested in this drum sheet:\n\n${sheetName}\n\nYou can view it here: ${sheetUrl}\n\nFrom Eric's Drum Sheets Library`);
-            
-            // Try to use native sharing if available (mobile)
             if (navigator.share) {
-                navigator.share({
-                    title: `Drum Sheet: ${sheetName}`,
-                    text: `Check out this drum sheet: ${sheetName}`,
-                    url: sheetUrl
-                }).catch((error) => {
-                    // If user cancels or share fails, fall back to email
-                    if (error.name !== 'AbortError') {
-                        window.location.href = `mailto:?subject=${subject}&body=${body}`;
-                    }
-                });
+                navigator.share({ title: `Drum Sheet: ${sheetName}`, text: `Check out this drum sheet: ${sheetName}`, url: sheetUrl })
+                    .catch((error) => { if (error.name !== 'AbortError') window.location.href = `mailto:?subject=${subject}&body=${body}`; });
             } else {
-                // Desktop: open email client
                 window.location.href = `mailto:?subject=${subject}&body=${body}`;
             }
-            
-            // Also copy link to clipboard
             if (navigator.clipboard) {
                 navigator.clipboard.writeText(sheetUrl).then(() => {
                     toast.classList.add('show');
-                    setTimeout(() => {
-                        toast.classList.remove('show');
-                    }, 3000);
-                });
+                    setTimeout(() => toast.classList.remove('show'), 3000);
+                }).catch(() => {});
             }
-        };
-        
-        // Search functionality
-        const searchBox = document.getElementById('searchBox');
-        const sections = document.querySelectorAll('.class-section');
-        const cards = document.querySelectorAll('.sheet-card');
-        
-        searchBox.addEventListener('input', (e) => {
-            const search = e.target.value.toLowerCase();
-            let hasResults = false;
-            
-            if (search === '') {
-                // Show all sections and cards
-                sections.forEach(section => {
-                    section.style.display = 'block';
-                });
-                cards.forEach(card => {
-                    card.style.display = 'block';
-                });
-                hasResults = true;
-            } else {
-                // Hide all sections first
-                sections.forEach(section => {
-                    section.style.display = 'none';
-                });
-                
-                // Show matching cards and their sections
-                cards.forEach(card => {
-                    const name = card.dataset.name;
-                    const className = card.dataset.class;
-                    
-                    if (name.includes(search) || className.includes(search)) {
-                        card.style.display = 'block';
-                        card.closest('.class-section').style.display = 'block';
-                        hasResults = true;
-                    } else {
-                        card.style.display = 'none';
-                    }
-                });
-                
-                // Hide sections with no visible cards
-                sections.forEach(section => {
-                    const visibleCards = section.querySelectorAll('.sheet-card[style="display: block;"]');
-                    if (visibleCards.length === 0) {
-                        section.style.display = 'none';
-                    }
-                });
+        }
+
+        document.getElementById('searchBox').addEventListener('input', (e) => {
+            const search = e.target.value.trim().toLowerCase();
+            let any = false;
+            for (const section of classGroups.querySelectorAll('.class-section')) {
+                let visible = 0;
+                for (const card of section.querySelectorAll('.sheet-card')) {
+                    const show = !search || card.dataset.search.includes(search);
+                    card.hidden = !show;
+                    if (show) visible++;
+                }
+                section.hidden = visible === 0;
+                if (visible) any = true;
             }
-            
-            noResults.style.display = hasResults ? 'none' : 'block';
-            classGroups.style.display = hasResults ? 'block' : 'none';
+            document.getElementById('noResults').hidden = any;
+            classGroups.hidden = !any;
         });
     </script>
 </body>
