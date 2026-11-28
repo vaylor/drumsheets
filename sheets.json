@@ -2,14 +2,20 @@
  "built": "2026-11-28",
  "sheets": [
   {
-   "title": "3-VOICE-COMPING",
+   "title": "3-Voice Comping",
    "subtitle": "",
    "className": "Chop Shop",
-   "version": "",
-   "updated": "2025-08-22",
-   "tags": [],
-   "path": "PDF/ChopShop/3-VOICE-COMPING.pdf",
-   "legacy": true
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "comping",
+    "three-voice",
+    "independence",
+    "triplets",
+    "latin-jazz",
+    "chop-shop"
+   ],
+   "path": "PDF/ChopShop/3voicecomping.pdf"
   },
   {
    "title": "Cross-Rhythms",
@@ -168,6 +174,57 @@
    "tags": [],
    "path": "PDF/Funk/running.pdf",
    "legacy": true
+  },
+  {
+   "title": "Jazz Warmups",
+   "subtitle": "",
+   "className": "Jazz",
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "ride-cymbal",
+    "swing",
+    "triplets",
+    "independence",
+    "chapin",
+    "snare-comping",
+    "jazz"
+   ],
+   "path": "PDF/Jazz/warmupsp1.pdf"
+  },
+  {
+   "title": "Bossa Nova",
+   "subtitle": "Brazilian – \"New Trend\"",
+   "className": "Latin",
+   "version": "4.1",
+   "updated": "2026-11-28",
+   "tags": [
+    "bossa-nova",
+    "brazilian",
+    "cross-stick",
+    "clave",
+    "polyrhythm",
+    "latin"
+   ],
+   "path": "PDF/Latin/bossa.pdf"
+  },
+  {
+   "title": "The Origins of \"Dreams\"",
+   "subtitle": "Stylings of Butch Trucks",
+   "className": "Roots Rock",
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "butch-trucks",
+    "dreams",
+    "triplets",
+    "flam-accents",
+    "swiss-army-triplets",
+    "jazz-waltz",
+    "latin",
+    "roots-rock"
+   ],
+   "path": "PDF/RootsRock/originsofdreams.pdf"
   },
   {
    "title": "allrise",
