@@ -263,7 +263,9 @@
             const subject = encodeURIComponent(`Check out this drum sheet: ${sheetName}`);
             const body = encodeURIComponent(`Hey!\n\nI thought you might be interested in this drum sheet:\n\n${sheetName}\n\nYou can view it here: ${sheetUrl}\n\nFrom Eric's Drum Sheets Library`);
             if (navigator.share) {
-                navigator.share({ title: `Drum Sheet: ${sheetName}`, text: `Check out this drum sheet: ${sheetName}`, url: sheetUrl })
+                // The link goes in the text, not the `url` field: share sheets fetch a `url` that
+                // points at a PDF and hand the file itself to Mail/Messages as an attachment.
+                navigator.share({ title: `Drum Sheet: ${sheetName}`, text: `Check out this drum sheet: ${sheetName}\n${sheetUrl}` })
                     .catch((error) => { if (error.name !== 'AbortError') window.location.href = `mailto:?subject=${subject}&body=${body}`; });
             } else {
                 window.location.href = `mailto:?subject=${subject}&body=${body}`;
