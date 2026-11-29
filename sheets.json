@@ -1083,6 +1083,36 @@
    "path": "PDF/Reading/drum-set-reading-warmups-6.pdf"
   },
   {
+   "key": "Reading/NewBreedWarmups",
+   "title": "New Breed",
+   "subtitle": "Warmups",
+   "className": "Reading",
+   "version": "1.0",
+   "updated": "2026-11-29",
+   "tags": [
+    "reading",
+    "drum-set",
+    "warmup",
+    "new-breed"
+   ],
+   "path": "PDF/Reading/new-breed-warmups.pdf"
+  },
+  {
+   "key": "Reading/NewBreedPractice",
+   "title": "New Breed – Practice Guide",
+   "subtitle": "",
+   "className": "Reading",
+   "version": "1.0",
+   "updated": "2026-11-29",
+   "tags": [
+    "reading",
+    "drum-set",
+    "practice-guide",
+    "new-breed"
+   ],
+   "path": "PDF/Reading/new-breed-practice.pdf"
+  },
+  {
    "key": "Reading/Origami",
    "title": "Origami",
    "subtitle": "",
@@ -1193,20 +1223,6 @@
     "reading"
    ],
    "path": "PDF/Reading/rud05.pdf"
-  },
-  {
-   "key": "Reading/New Breed Warmups",
-   "title": "New Breed",
-   "subtitle": "Warmups",
-   "className": "Reading",
-   "pending": true
-  },
-  {
-   "key": "Reading/New Breed Practice",
-   "title": "New Breed Practice",
-   "subtitle": "",
-   "className": "Reading",
-   "pending": true
   },
   {
    "key": "RootsRock/BlackHeartedWoman",
