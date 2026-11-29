@@ -302,16 +302,27 @@
    "legacy": true
   },
   {
-   "key": "Funk/Color Complex",
-   "title": "Color Complex",
-   "subtitle": "",
-   "className": "Funk",
-   "pending": true
-  },
-  {
    "key": "Funk/CymbalPatterns",
    "title": "Cymbal Patterns",
    "subtitle": "Ride Cymbal and Hi-Hat",
+   "className": "Funk",
+   "version": "1.1",
+   "updated": "2026-11-28",
+   "tags": [
+    "ride-cymbal",
+    "bell",
+    "hi-hat",
+    "sixteenth-notes",
+    "ghost-notes",
+    "rock-grooves",
+    "funk"
+   ],
+   "path": "PDF/Funk/cymbalpatterns.pdf"
+  },
+  {
+   "key": "Funk/Color Complex",
+   "title": "Color Complex",
+   "subtitle": "",
    "className": "Funk",
    "pending": true
   },
@@ -809,6 +820,24 @@
    "legacy": true
   },
   {
+   "key": "Snare/Clockwise",
+   "title": "Clockwise",
+   "subtitle": "",
+   "className": "Snare",
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "snare-solo",
+    "odd-meter",
+    "flams",
+    "rolls",
+    "stick-on-stick",
+    "dynamics",
+    "snare"
+   ],
+   "path": "PDF/Snare/clockwise.pdf"
+  },
+  {
    "key": "Snare/CodeToJoy",
    "title": "codetojoy",
    "subtitle": "",
@@ -1115,13 +1144,6 @@
    "tags": [],
    "path": "PDF/Snare/wheelhouse.pdf",
    "legacy": true
-  },
-  {
-   "key": "Snare/Clockwise",
-   "title": "Clockwise",
-   "subtitle": "",
-   "className": "Snare",
-   "pending": true
   },
   {
    "key": "Technique/SwissArmyTriplets",
