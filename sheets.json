@@ -747,6 +747,40 @@
    "pending": true
   },
   {
+   "key": "RootsRock/BlackHeartedWoman",
+   "title": "Black Hearted Woman",
+   "subtitle": "",
+   "className": "Roots Rock",
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "butch-trucks",
+    "odd-meter",
+    "seven-eight",
+    "counting",
+    "composite-rhythm",
+    "roots-rock"
+   ],
+   "path": "PDF/RootsRock/blackhearted.pdf"
+  },
+  {
+   "key": "RootsRock/PickAGripe",
+   "title": "Pick A Gripe",
+   "subtitle": "The 31st of February",
+   "className": "Roots Rock",
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "butch-trucks",
+    "transcription",
+    "chart",
+    "five-eight",
+    "percent-repeats",
+    "roots-rock"
+   ],
+   "path": "PDF/RootsRock/pickagripe.pdf"
+  },
+  {
    "key": "RootsRock/OriginsOfDreams",
    "title": "The Origins of \"Dreams\"",
    "subtitle": "Stylings of Butch Trucks",
@@ -766,25 +800,22 @@
    "path": "PDF/RootsRock/originsofdreams.pdf"
   },
   {
-   "key": "RootsRock/BlackHeartedWoman",
-   "title": "Black Hearted Woman",
-   "subtitle": "",
-   "className": "Roots Rock",
-   "pending": true
-  },
-  {
-   "key": "RootsRock/PickAGripe",
-   "title": "Pick A Gripe",
-   "subtitle": "",
-   "className": "Roots Rock",
-   "pending": true
-  },
-  {
    "key": "RootsRock/WhippingPost",
    "title": "Whipping Post",
    "subtitle": "",
    "className": "Roots Rock",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "butch-trucks",
+    "odd-meter",
+    "eleven-eight",
+    "rolls",
+    "flams",
+    "toms",
+    "roots-rock"
+   ],
+   "path": "PDF/RootsRock/wp.pdf"
   },
   {
    "key": "Snare/AllRise",
