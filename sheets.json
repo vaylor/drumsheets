@@ -1394,61 +1394,124 @@
   },
   {
    "key": "Snare/DontSleepOnIt",
-   "title": "dontsleeponit",
+   "title": "Don't Sleep On It",
    "subtitle": "",
    "className": "Snare",
-   "version": "",
-   "updated": "2025-08-23",
-   "tags": [],
-   "path": "PDF/Snare/dontsleeponit.pdf",
-   "legacy": true
+   "version": "1.0",
+   "updated": "2026-11-29",
+   "tags": [
+    "snare-solo",
+    "mixed-meter",
+    "flams",
+    "flam-accents",
+    "flam-taps",
+    "rolls",
+    "sextuplets",
+    "dynamics",
+    "snare"
+   ],
+   "path": "PDF/Snare/dontsleeponit.pdf"
   },
   {
    "key": "Snare/DoubleDown",
-   "title": "doubledown",
+   "title": "Double Down",
    "subtitle": "",
    "className": "Snare",
-   "version": "",
-   "updated": "2025-08-23",
-   "tags": [],
-   "path": "PDF/Snare/doubledown.pdf",
-   "legacy": true
+   "version": "1.0",
+   "updated": "2026-11-29",
+   "tags": [
+    "snare-solo",
+    "mixed-meter",
+    "doubles",
+    "flams",
+    "triplets",
+    "rolls",
+    "percent-repeats",
+    "snare"
+   ],
+   "path": "PDF/Snare/doubledown.pdf"
   },
   {
    "key": "Snare/DriveForFive",
-   "title": "driveforfive",
+   "title": "Drive For Five",
    "subtitle": "",
    "className": "Snare",
-   "version": "",
-   "updated": "2025-08-23",
-   "tags": [],
-   "path": "PDF/Snare/driveforfive.pdf",
-   "legacy": true
+   "version": "1.0",
+   "updated": "2026-11-29",
+   "tags": [
+    "snare-solo",
+    "odd-meter",
+    "five-eight",
+    "32nd-notes",
+    "flams",
+    "flam-accents",
+    "sextuplets",
+    "rolls",
+    "snare"
+   ],
+   "path": "PDF/Snare/driveforfive.pdf"
   },
   {
    "key": "Snare/FeedTheNeed",
-   "title": "feedtheneed",
+   "title": "Feed The Need",
    "subtitle": "",
    "className": "Snare",
-   "version": "",
-   "updated": "2025-08-23",
-   "tags": [],
-   "path": "PDF/Snare/feedtheneed.pdf",
-   "legacy": true
+   "version": "1.0",
+   "updated": "2026-11-29",
+   "tags": [
+    "snare-solo",
+    "compound-meter",
+    "rolls",
+    "flams",
+    "flam-accents",
+    "doubles",
+    "32nd-notes",
+    "snare"
+   ],
+   "path": "PDF/Snare/feedtheneed.pdf"
   },
   {
    "key": "Snare/GoWithTheFlow",
-   "title": "gowiththeflow",
+   "title": "Go With The Flow",
    "subtitle": "",
    "className": "Snare",
-   "version": "",
-   "updated": "2025-08-23",
-   "tags": [],
-   "path": "PDF/Snare/gowiththeflow.pdf",
-   "legacy": true
+   "version": "1.0",
+   "updated": "2026-11-29",
+   "tags": [
+    "snare-solo",
+    "mixed-meter",
+    "flams",
+    "flam-accents",
+    "flam-taps",
+    "rolls",
+    "32nd-notes",
+    "sextuplets",
+    "snare"
+   ],
+   "path": "PDF/Snare/gowiththeflow.pdf"
   },
   {
    "key": "Snare/HalfAndHalf",
+   "title": "Half & Half",
+   "subtitle": "",
+   "className": "Snare",
+   "version": "1.0",
+   "updated": "2026-11-29",
+   "tags": [
+    "snare-solo",
+    "odd-meter",
+    "mixed-meter",
+    "flams",
+    "buzz-rolls",
+    "rolls",
+    "32nd-notes",
+    "repeats",
+    "snare"
+   ],
+   "path": "PDF/Snare/halfandhalf.pdf"
+  },
+  {
+   "key": "",
    "title": "half_half",
    "subtitle": "",
    "className": "Snare",
@@ -1460,80 +1523,145 @@
   },
   {
    "key": "Snare/HonorRoll",
-   "title": "honorroll",
+   "title": "Honor Roll",
    "subtitle": "",
    "className": "Snare",
-   "version": "",
-   "updated": "2025-08-23",
-   "tags": [],
-   "path": "PDF/Snare/honorroll.pdf",
-   "legacy": true
+   "version": "1.0",
+   "updated": "2026-11-29",
+   "tags": [
+    "snare-solo",
+    "mixed-meter",
+    "odd-meter",
+    "rolls",
+    "flams",
+    "flam-accents",
+    "dynamics",
+    "doubles",
+    "32nd-notes",
+    "snare"
+   ],
+   "path": "PDF/Snare/honorroll.pdf"
   },
   {
    "key": "Snare/HopeOnTheHorizon",
-   "title": "hopeonthehorizon",
+   "title": "Hope On The Horizon",
    "subtitle": "",
    "className": "Snare",
-   "version": "",
-   "updated": "2025-08-23",
-   "tags": [],
-   "path": "PDF/Snare/hopeonthehorizon.pdf",
-   "legacy": true
+   "version": "1.0",
+   "updated": "2026-11-29",
+   "tags": [
+    "snare-solo",
+    "odd-meter",
+    "mixed-meter",
+    "singles",
+    "sixteenth-note-triplets",
+    "dynamics",
+    "flams",
+    "accents",
+    "snare"
+   ],
+   "path": "PDF/Snare/hopeonthehorizon.pdf"
   },
   {
    "key": "Snare/Hopscotch",
-   "title": "hopscotch",
+   "title": "Hopscotch",
    "subtitle": "",
    "className": "Snare",
-   "version": "",
-   "updated": "2025-08-23",
-   "tags": [],
-   "path": "PDF/Snare/hopscotch.pdf",
-   "legacy": true
+   "version": "1.0",
+   "updated": "2026-11-29",
+   "tags": [
+    "snare-solo",
+    "mixed-meter",
+    "odd-meter",
+    "rolls",
+    "flams",
+    "flam-accents",
+    "drags",
+    "sextuplets",
+    "dynamics",
+    "snare"
+   ],
+   "path": "PDF/Snare/hopscotch.pdf"
   },
   {
    "key": "Snare/Hourglass",
-   "title": "hourglass",
+   "title": "Hourglass",
    "subtitle": "",
    "className": "Snare",
-   "version": "",
-   "updated": "2025-08-23",
-   "tags": [],
-   "path": "PDF/Snare/hourglass.pdf",
-   "legacy": true
+   "version": "1.0",
+   "updated": "2026-11-29",
+   "tags": [
+    "snare-solo",
+    "odd-meter",
+    "mixed-meter",
+    "flams",
+    "flam-accents",
+    "rolls",
+    "buzz-rolls",
+    "triplets",
+    "snare"
+   ],
+   "path": "PDF/Snare/hourglass.pdf"
   },
   {
    "key": "Snare/JumpingJacks",
-   "title": "jumpingjacks",
+   "title": "Jumping Jacks",
    "subtitle": "",
    "className": "Snare",
-   "version": "",
-   "updated": "2025-08-23",
-   "tags": [],
-   "path": "PDF/Snare/jumpingjacks.pdf",
-   "legacy": true
+   "version": "1.0",
+   "updated": "2026-11-29",
+   "tags": [
+    "snare-solo",
+    "rudimental",
+    "two-four",
+    "drags",
+    "flams",
+    "rolls",
+    "repeats",
+    "wilcoxon",
+    "snare"
+   ],
+   "path": "PDF/Snare/jumpingjacks.pdf"
   },
   {
    "key": "Snare/MagicHat",
-   "title": "magichat",
+   "title": "Magic Hat",
    "subtitle": "",
    "className": "Snare",
-   "version": "",
-   "updated": "2025-08-23",
-   "tags": [],
-   "path": "PDF/Snare/magichat.pdf",
-   "legacy": true
+   "version": "1.0",
+   "updated": "2026-11-29",
+   "tags": [
+    "snare-solo",
+    "mixed-meter",
+    "triplets",
+    "quintuplets",
+    "rolls",
+    "doubles",
+    "accents",
+    "dynamics",
+    "snare"
+   ],
+   "path": "PDF/Snare/magichat.pdf"
   },
   {
    "key": "Snare/Maize",
-   "title": "maize",
+   "title": "Maize",
    "subtitle": "",
    "className": "Snare",
-   "version": "",
-   "updated": "2025-10-06",
-   "tags": [],
-   "path": "PDF/Snare/maize.pdf",
-   "legacy": true
+   "version": "1.0",
+   "updated": "2026-11-29",
+   "tags": [
+    "snare-solo",
+    "mixed-meter",
+    "flams",
+    "flam-accents",
+    "flam-taps",
+    "rolls",
+    "sixteenth-note-triplets",
+    "drags",
+    "snare"
+   ],
+   "path": "PDF/Snare/maize.pdf"
   },
   {
    "key": "Snare/Marbles",
