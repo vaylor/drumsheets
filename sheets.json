@@ -1,7 +1,9 @@
 {
- "built": "2026-11-28",
+ "built": "2026-11-29",
+ "repo": "vaylor/drumsheets",
  "sheets": [
   {
+   "key": "ChopShop/3VoiceComping",
    "title": "3-Voice Comping",
    "subtitle": "",
    "className": "Chop Shop",
@@ -18,6 +20,7 @@
    "path": "PDF/ChopShop/3voicecomping.pdf"
   },
   {
+   "key": "ChopShop/Cross Rhythms",
    "title": "Cross-Rhythms",
    "subtitle": "",
    "className": "Chop Shop",
@@ -34,6 +37,7 @@
    "path": "PDF/ChopShop/crossrhythms.pdf"
   },
   {
+   "key": "ChopShop/Fusion Fill",
    "title": "Fusion Fill",
    "subtitle": "",
    "className": "Chop Shop",
@@ -50,6 +54,7 @@
    "path": "PDF/ChopShop/fusionfill.pdf"
   },
   {
+   "key": "ChopShop/Odd Groupings",
    "title": "Odd Groupings",
    "subtitle": "",
    "className": "Chop Shop",
@@ -66,6 +71,63 @@
    "path": "PDF/ChopShop/oddgroupings.pdf"
   },
   {
+   "key": "ChopShop/32ndNoteDiddles",
+   "title": "32nd Note Diddles",
+   "subtitle": "",
+   "className": "Chop Shop",
+   "pending": true
+  },
+  {
+   "key": "ChopShop/BeatDisplacement16thNotes",
+   "title": "Beat Displacement 16th Notes",
+   "subtitle": "",
+   "className": "Chop Shop",
+   "pending": true
+  },
+  {
+   "key": "ChopShop/Odd Meter Quarter Note Pulse",
+   "title": "Odd-Meter",
+   "subtitle": "Quarter Note Pulse",
+   "className": "Chop Shop",
+   "pending": true
+  },
+  {
+   "key": "ChopShop/Sweeps",
+   "title": "Sweeps",
+   "subtitle": "",
+   "className": "Chop Shop",
+   "pending": true
+  },
+  {
+   "key": "ChopShop/Syncopation Inverted Paradiddles",
+   "title": "Syncopation",
+   "subtitle": "Inverted Paradiddles",
+   "className": "Chop Shop",
+   "pending": true
+  },
+  {
+   "key": "ChopShop/Syncopation Soloing 16th Notes",
+   "title": "Syncopation",
+   "subtitle": "Soloing – 16th Notes",
+   "className": "Chop Shop",
+   "pending": true
+  },
+  {
+   "key": "ChopShop/Syncopation Soloing Triplets",
+   "title": "Syncopation",
+   "subtitle": "Soloing – Triplets",
+   "className": "Chop Shop",
+   "pending": true
+  },
+  {
+   "key": "ChopShop/Triplets Per Drum",
+   "title": "Triplets Per Drum",
+   "subtitle": "",
+   "className": "Chop Shop",
+   "pending": true
+  },
+  {
+   "key": "Click/Bo Diddley",
    "title": "Bo Diddley Beat",
    "subtitle": "",
    "className": "Click",
@@ -80,6 +142,7 @@
    "path": "PDF/Click/bodiddley.pdf"
   },
   {
+   "key": "Click/Train Beat",
    "title": "Train Beat",
    "subtitle": "Two Beat",
    "className": "Click",
@@ -96,6 +159,84 @@
    "path": "PDF/Click/trainbeatfull.pdf"
   },
   {
+   "key": "Click/Click Feel",
+   "title": "Click",
+   "subtitle": "Feel",
+   "className": "Click",
+   "pending": true
+  },
+  {
+   "key": "Click/Click Metric Modulation",
+   "title": "Click",
+   "subtitle": "Rhythmic Illusion – Metric Modulation",
+   "className": "Click",
+   "pending": true
+  },
+  {
+   "key": "Click/Click Modulation Intro",
+   "title": "Click",
+   "subtitle": "Rhythmic Illusion – Metric Modulation",
+   "className": "Click",
+   "pending": true
+  },
+  {
+   "key": "Click/Click 6-8 Superimposition",
+   "title": "Click",
+   "subtitle": "Rhythmic Illusion – Metric Modulation ( : )",
+   "className": "Click",
+   "pending": true
+  },
+  {
+   "key": "Click/Click 3-4 Modulation",
+   "title": "Click",
+   "subtitle": "Rhythmic Illusion – Metric Modulation (3:4)",
+   "className": "Click",
+   "pending": true
+  },
+  {
+   "key": "Click/Click 5-4 Modulation",
+   "title": "Click",
+   "subtitle": "Rhythmic Illusion – Metric Modulation (5:4)",
+   "className": "Click",
+   "pending": true
+  },
+  {
+   "key": "Click/Click 7-9 Modulation",
+   "title": "Click",
+   "subtitle": "Rhythmic Illusion – Metric Modulation (7-9)",
+   "className": "Click",
+   "pending": true
+  },
+  {
+   "key": "Click/Click Paratriplets",
+   "title": "Click",
+   "subtitle": "Rhythmic Illusion – Metric Modulation (Paratriplets)",
+   "className": "Click",
+   "pending": true
+  },
+  {
+   "key": "Click/Click Styles",
+   "title": "Click",
+   "subtitle": "Styles",
+   "className": "Click",
+   "pending": true
+  },
+  {
+   "key": "Click/Movable Click",
+   "title": "Movable Click",
+   "subtitle": "",
+   "className": "Click",
+   "pending": true
+  },
+  {
+   "key": "Click/Quarter Note Triplets",
+   "title": "Quarter Note Triplets",
+   "subtitle": "",
+   "className": "Click",
+   "pending": true
+  },
+  {
+   "key": "DoubleBass/BellPatterns",
    "title": "bellpatterns",
    "subtitle": "",
    "className": "Double Bass",
@@ -106,16 +247,62 @@
    "legacy": true
   },
   {
-   "title": "bellpatterns",
+   "key": "DoubleBass/Sixteenth",
+   "title": "doublesixteenths",
    "subtitle": "",
-   "className": "Funk",
+   "className": "Double Bass",
    "version": "",
-   "updated": "2026-05-02",
+   "updated": "2025-08-22",
    "tags": [],
-   "path": "PDF/Funk/bellpatterns.pdf",
+   "path": "PDF/Funk/doublesixteenths.pdf",
    "legacy": true
   },
   {
+   "key": "DoubleBass/DoubleTime",
+   "title": "doubletime",
+   "subtitle": "",
+   "className": "Double Bass",
+   "version": "",
+   "updated": "2025-08-22",
+   "tags": [],
+   "path": "PDF/Funk/doubletime.pdf",
+   "legacy": true
+  },
+  {
+   "key": "DoubleBass/HalfTimeBell",
+   "title": "halftime",
+   "subtitle": "",
+   "className": "Double Bass",
+   "version": "",
+   "updated": "2025-08-22",
+   "tags": [],
+   "path": "PDF/Funk/halftime.pdf",
+   "legacy": true
+  },
+  {
+   "key": "DoubleBass/HalfTimeGrooves",
+   "title": "halftimegrooves",
+   "subtitle": "",
+   "className": "Double Bass",
+   "version": "",
+   "updated": "2025-08-22",
+   "tags": [],
+   "path": "PDF/Funk/halftimegrooves.pdf",
+   "legacy": true
+  },
+  {
+   "key": "DoubleBass/Running",
+   "title": "running",
+   "subtitle": "",
+   "className": "Double Bass",
+   "version": "",
+   "updated": "2025-08-22",
+   "tags": [],
+   "path": "PDF/Funk/running.pdf",
+   "legacy": true
+  },
+  {
+   "key": "FUNK/CymbalPatterns",
    "title": "Cymbal Patterns",
    "subtitle": "Ride Cymbal and Hi-Hat",
    "className": "Funk",
@@ -133,56 +320,105 @@
    "path": "PDF/Funk/cymbalpatterns.pdf"
   },
   {
-   "title": "doublesixteenths",
+   "key": "FUNK/Color Complex",
+   "title": "Color Complex",
    "subtitle": "",
    "className": "Funk",
-   "version": "",
-   "updated": "2025-08-22",
-   "tags": [],
-   "path": "PDF/Funk/doublesixteenths.pdf",
-   "legacy": true
+   "pending": true
   },
   {
-   "title": "doubletime",
+   "key": "FUNK/Funk Book",
+   "title": "Funk Book",
    "subtitle": "",
    "className": "Funk",
-   "version": "",
-   "updated": "2025-08-22",
-   "tags": [],
-   "path": "PDF/Funk/doubletime.pdf",
-   "legacy": true
+   "pending": true
   },
   {
-   "title": "halftime",
+   "key": "FUNK/Funk Shuffle",
+   "title": "Funk Shuffle",
    "subtitle": "",
    "className": "Funk",
-   "version": "",
-   "updated": "2025-08-22",
-   "tags": [],
-   "path": "PDF/Funk/halftime.pdf",
-   "legacy": true
+   "pending": true
   },
   {
-   "title": "halftimegrooves",
+   "key": "FUNK/Funk Transcriptions I",
+   "title": "Funk Transcriptions",
+   "subtitle": "1-Bar Phrases",
+   "className": "Funk",
+   "pending": true
+  },
+  {
+   "key": "FUNK/Funk Transcriptions II",
+   "title": "Funk Transcriptions",
+   "subtitle": "2-Bar Phrases, Displaced 8ths",
+   "className": "Funk",
+   "pending": true
+  },
+  {
+   "key": "FUNK/Funk Transcriptions III",
+   "title": "Funk Transcriptions",
+   "subtitle": "2-Bar Phrases, No Ghost Notes",
+   "className": "Funk",
+   "pending": true
+  },
+  {
+   "key": "FUNK/Funk Transcriptions IV",
+   "title": "Funk Transcriptions",
+   "subtitle": "Advanced 2-Bar Phrases",
+   "className": "Funk",
+   "pending": true
+  },
+  {
+   "key": "FUNK/Inverted Paradiddles",
+   "title": "Inverted Paradiddles",
+   "subtitle": "“Diddle in the Middle”",
+   "className": "Funk",
+   "pending": true
+  },
+  {
+   "key": "FUNK/Linear",
+   "title": "Linear",
    "subtitle": "",
    "className": "Funk",
-   "version": "",
-   "updated": "2025-08-22",
-   "tags": [],
-   "path": "PDF/Funk/halftimegrooves.pdf",
-   "legacy": true
+   "pending": true
   },
   {
-   "title": "running",
+   "key": "FUNK/Linear Bass Drum HiHat Grooves",
+   "title": "Linear",
+   "subtitle": "Bass Drum/Hi-Hat Grooves",
+   "className": "Funk",
+   "pending": true
+  },
+  {
+   "key": "FUNK/Linear Transcriptions",
+   "title": "Linear Transcriptions",
    "subtitle": "",
    "className": "Funk",
-   "version": "",
-   "updated": "2025-08-22",
-   "tags": [],
-   "path": "PDF/Funk/running.pdf",
-   "legacy": true
+   "pending": true
   },
   {
+   "key": "FUNK/Paradiddle Grooves",
+   "title": "Paradiddle Grooves",
+   "subtitle": "",
+   "className": "Funk",
+   "pending": true
+  },
+  {
+   "key": "FUNK/Purdie Shuffle",
+   "title": "Purdie Shuffle",
+   "subtitle": "",
+   "className": "Funk",
+   "pending": true
+  },
+  {
+   "key": "FUNK/Upbeat Groove",
+   "title": "Upbeat Groove",
+   "subtitle": "",
+   "className": "Funk",
+   "pending": true
+  },
+  {
+   "key": "Jazz/WarmupsP1",
    "title": "Jazz Warmups",
    "subtitle": "",
    "className": "Jazz",
@@ -200,6 +436,119 @@
    "path": "PDF/Jazz/warmupsp1.pdf"
   },
   {
+   "key": "Jazz/34comping",
+   "title": "34comping",
+   "subtitle": "",
+   "className": "Jazz",
+   "pending": true
+  },
+  {
+   "key": "Jazz/Chapin Page 7",
+   "title": "Chapin - Page 7",
+   "subtitle": "Comping",
+   "className": "Jazz",
+   "pending": true
+  },
+  {
+   "key": "Jazz/Chapin Page 8",
+   "title": "Chapin - Page 8",
+   "subtitle": "Solo",
+   "className": "Jazz",
+   "pending": true
+  },
+  {
+   "key": "Jazz/Hi-Hat Comping",
+   "title": "Hi-Hat Comping",
+   "subtitle": "",
+   "className": "Jazz",
+   "pending": true
+  },
+  {
+   "key": "Jazz/Quarter Note Triplet Accents",
+   "title": "Jazz Accents",
+   "subtitle": "Quarter Note Triplets",
+   "className": "Jazz",
+   "pending": true
+  },
+  {
+   "key": "Jazz/Upbeat Accents",
+   "title": "Jazz Accents",
+   "subtitle": "Upbeats",
+   "className": "Jazz",
+   "pending": true
+  },
+  {
+   "key": "Jazz/Comping",
+   "title": "Jazz Comping",
+   "subtitle": "",
+   "className": "Jazz",
+   "pending": true
+  },
+  {
+   "key": "Jazz/Quarter Note Triplets",
+   "title": "Jazz Comping",
+   "subtitle": "Quarter Note Triplets",
+   "className": "Jazz",
+   "pending": true
+  },
+  {
+   "key": "Jazz/Triplets",
+   "title": "Jazz Comping",
+   "subtitle": "Triplets",
+   "className": "Jazz",
+   "pending": true
+  },
+  {
+   "key": "Jazz/JazzCompingIn5",
+   "title": "Jazz Comping in 5",
+   "subtitle": "",
+   "className": "Jazz",
+   "pending": true
+  },
+  {
+   "key": "Jazz/Warmups",
+   "title": "Jazz Warmups",
+   "subtitle": "",
+   "className": "Jazz",
+   "pending": true
+  },
+  {
+   "key": "Jazz/Warmup Triplets",
+   "title": "Jazz Warmups",
+   "subtitle": "Triplets",
+   "className": "Jazz",
+   "pending": true
+  },
+  {
+   "key": "Jazz/Triplet Feel",
+   "title": "Reading Triplet Feel",
+   "subtitle": "",
+   "className": "Jazz",
+   "pending": true
+  },
+  {
+   "key": "Jazz/Second Line",
+   "title": "Second-Line",
+   "subtitle": "New Orleans",
+   "className": "Jazz",
+   "pending": true
+  },
+  {
+   "key": "Jazz/Syncopation Bass Snare Comping",
+   "title": "Syncopation",
+   "subtitle": "Bass/Snare Comping",
+   "className": "Jazz",
+   "pending": true
+  },
+  {
+   "key": "Jazz/Syncopation",
+   "title": "Syncopation",
+   "subtitle": "Snare Comping",
+   "className": "Jazz",
+   "pending": true
+  },
+  {
+   "key": "Latin/Bossa Nova",
    "title": "Bossa Nova",
    "subtitle": "Brazilian – \"New Trend\"",
    "className": "Latin",
@@ -216,6 +565,189 @@
    "path": "PDF/Latin/bossa.pdf"
   },
   {
+   "key": "Latin/Afro Cuban",
+   "title": "Afro-Cuban",
+   "subtitle": "",
+   "className": "Latin",
+   "pending": true
+  },
+  {
+   "key": "Latin/Calypso",
+   "title": "Calypso",
+   "subtitle": "Caribbean",
+   "className": "Latin",
+   "pending": true
+  },
+  {
+   "key": "Latin/Clave",
+   "title": "Clave",
+   "subtitle": "",
+   "className": "Latin",
+   "pending": true
+  },
+  {
+   "key": "Latin/CuBop",
+   "title": "Cu-Bop",
+   "subtitle": "Latin Jazz",
+   "className": "Latin",
+   "pending": true
+  },
+  {
+   "key": "Latin/Gahu",
+   "title": "Gahu",
+   "subtitle": "West African – Ewe people of Ghana · Recreational Dance – “Highlife”",
+   "className": "Latin",
+   "pending": true
+  },
+  {
+   "key": "Latin/Guaguanco",
+   "title": "Guaguanco",
+   "subtitle": "",
+   "className": "Latin",
+   "pending": true
+  },
+  {
+   "key": "Latin/Lating Comping",
+   "title": "Latin Comping",
+   "subtitle": "3-2 Rumba Clave, 8ths & 16ths",
+   "className": "Latin",
+   "pending": true
+  },
+  {
+   "key": "Latin/Latin Rock",
+   "title": "Latin Rock",
+   "subtitle": "",
+   "className": "Latin",
+   "pending": true
+  },
+  {
+   "key": "Latin/Mozambique",
+   "title": "Mozambique",
+   "subtitle": "",
+   "className": "Latin",
+   "pending": true
+  },
+  {
+   "key": "Latin/Reggae",
+   "title": "Reggae",
+   "subtitle": "Jamaican",
+   "className": "Latin",
+   "pending": true
+  },
+  {
+   "key": "Latin/Rumba",
+   "title": "Rumba",
+   "subtitle": "",
+   "className": "Latin",
+   "pending": true
+  },
+  {
+   "key": "Latin/Samba",
+   "title": "Samba",
+   "subtitle": "Brazilian – Fast",
+   "className": "Latin",
+   "pending": true
+  },
+  {
+   "key": "Latin/Simple Songo",
+   "title": "Simple Songo",
+   "subtitle": "",
+   "className": "Latin",
+   "pending": true
+  },
+  {
+   "key": "Latin/Songo",
+   "title": "Songo",
+   "subtitle": "",
+   "className": "Latin",
+   "pending": true
+  },
+  {
+   "key": "Latin/Yanvalou",
+   "title": "Yanvalou",
+   "subtitle": "Afro-Haitian",
+   "className": "Latin",
+   "pending": true
+  },
+  {
+   "key": "READING/BasicRockBeats",
+   "title": "Basic Rock Beats",
+   "subtitle": "1-Handed 16th Notes On Hi-Hat",
+   "className": "Reading",
+   "pending": true
+  },
+  {
+   "key": "READING/TheoryGuide",
+   "title": "Basics of Reading Rhythm",
+   "subtitle": "",
+   "className": "Reading",
+   "pending": true
+  },
+  {
+   "key": "READING/Beelzebub",
+   "title": "Beelzebub",
+   "subtitle": "",
+   "className": "Reading",
+   "pending": true
+  },
+  {
+   "key": "READING/BoDiddley",
+   "title": "Bo Diddley Beat",
+   "subtitle": "",
+   "className": "Reading",
+   "pending": true
+  },
+  {
+   "key": "READING/DrumSetReading",
+   "title": "Drum Set Reading",
+   "subtitle": "",
+   "className": "Reading",
+   "pending": true
+  },
+  {
+   "key": "READING/DrumSetReadingWarmups",
+   "title": "Drum Set Reading – Warmups",
+   "subtitle": "Cymbal Pattern #1: 16ths on ride, step quarters on hi-hat",
+   "className": "Reading",
+   "pending": true
+  },
+  {
+   "key": "READING/New Breed Warmups",
+   "title": "New Breed",
+   "subtitle": "Warmups",
+   "className": "Reading",
+   "pending": true
+  },
+  {
+   "key": "READING/New Breed Practice",
+   "title": "New Breed Practice",
+   "subtitle": "",
+   "className": "Reading",
+   "pending": true
+  },
+  {
+   "key": "READING/Origami",
+   "title": "Origami",
+   "subtitle": "",
+   "className": "Reading",
+   "pending": true
+  },
+  {
+   "key": "READING/ReadingRhythm",
+   "title": "Reading Rhythm",
+   "subtitle": "Snare Line",
+   "className": "Reading",
+   "pending": true
+  },
+  {
+   "key": "READING/RudimentalEtudes",
+   "title": "Rudimental Snare Drum Etude #1",
+   "subtitle": "",
+   "className": "Reading",
+   "pending": true
+  },
+  {
+   "key": "RootsRock/OriginsOfDreams",
    "title": "The Origins of \"Dreams\"",
    "subtitle": "Stylings of Butch Trucks",
    "className": "Roots Rock",
@@ -234,6 +766,28 @@
    "path": "PDF/RootsRock/originsofdreams.pdf"
   },
   {
+   "key": "RootsRock/BlackHeartedWoman",
+   "title": "Black Hearted Woman",
+   "subtitle": "",
+   "className": "Roots Rock",
+   "pending": true
+  },
+  {
+   "key": "RootsRock/PickAGripe",
+   "title": "Pick A Gripe",
+   "subtitle": "",
+   "className": "Roots Rock",
+   "pending": true
+  },
+  {
+   "key": "RootsRock/WhippingPost",
+   "title": "Whipping Post",
+   "subtitle": "",
+   "className": "Roots Rock",
+   "pending": true
+  },
+  {
+   "key": "SNARE/AllRise",
    "title": "allrise",
    "subtitle": "",
    "className": "Snare",
@@ -244,6 +798,7 @@
    "legacy": true
   },
   {
+   "key": "SNARE/BeatTheHeat",
    "title": "beattheheat",
    "subtitle": "",
    "className": "Snare",
@@ -254,6 +809,7 @@
    "legacy": true
   },
   {
+   "key": "SNARE/BLUEtiful",
    "title": "bluetiful",
    "subtitle": "",
    "className": "Snare",
@@ -264,6 +820,7 @@
    "legacy": true
   },
   {
+   "key": "SNARE/Clockwise",
    "title": "Clockwise",
    "subtitle": "",
    "className": "Snare",
@@ -281,6 +838,7 @@
    "path": "PDF/Snare/clockwise.pdf"
   },
   {
+   "key": "SNARE/CodeToJoy",
    "title": "codetojoy",
    "subtitle": "",
    "className": "Snare",
@@ -291,6 +849,7 @@
    "legacy": true
   },
   {
+   "key": "SNARE/DicerSnares",
    "title": "dicersnares",
    "subtitle": "",
    "className": "Snare",
@@ -301,6 +860,7 @@
    "legacy": true
   },
   {
+   "key": "SNARE/DontSleepOnIt",
    "title": "dontsleeponit",
    "subtitle": "",
    "className": "Snare",
@@ -311,6 +871,7 @@
    "legacy": true
   },
   {
+   "key": "SNARE/DoubleDown",
    "title": "doubledown",
    "subtitle": "",
    "className": "Snare",
@@ -321,6 +882,7 @@
    "legacy": true
   },
   {
+   "key": "SNARE/DriveForFive",
    "title": "driveforfive",
    "subtitle": "",
    "className": "Snare",
@@ -331,6 +893,7 @@
    "legacy": true
   },
   {
+   "key": "SNARE/FeedTheNeed",
    "title": "feedtheneed",
    "subtitle": "",
    "className": "Snare",
@@ -341,6 +904,7 @@
    "legacy": true
   },
   {
+   "key": "SNARE/GoWithTheFlow",
    "title": "gowiththeflow",
    "subtitle": "",
    "className": "Snare",
@@ -351,6 +915,7 @@
    "legacy": true
   },
   {
+   "key": "SNARE/HalfAndHalf",
    "title": "half_half",
    "subtitle": "",
    "className": "Snare",
@@ -361,6 +926,7 @@
    "legacy": true
   },
   {
+   "key": "SNARE/HonorRoll",
    "title": "honorroll",
    "subtitle": "",
    "className": "Snare",
@@ -371,6 +937,7 @@
    "legacy": true
   },
   {
+   "key": "SNARE/HopeOnTheHorizon",
    "title": "hopeonthehorizon",
    "subtitle": "",
    "className": "Snare",
@@ -381,6 +948,7 @@
    "legacy": true
   },
   {
+   "key": "SNARE/Hopscotch",
    "title": "hopscotch",
    "subtitle": "",
    "className": "Snare",
@@ -391,6 +959,7 @@
    "legacy": true
   },
   {
+   "key": "SNARE/Hourglass",
    "title": "hourglass",
    "subtitle": "",
    "className": "Snare",
@@ -401,6 +970,7 @@
    "legacy": true
   },
   {
+   "key": "SNARE/JumpingJacks",
    "title": "jumpingjacks",
    "subtitle": "",
    "className": "Snare",
@@ -411,6 +981,7 @@
    "legacy": true
   },
   {
+   "key": "SNARE/MagicHat",
    "title": "magichat",
    "subtitle": "",
    "className": "Snare",
@@ -421,6 +992,7 @@
    "legacy": true
   },
   {
+   "key": "SNARE/Maize",
    "title": "maize",
    "subtitle": "",
    "className": "Snare",
@@ -431,6 +1003,7 @@
    "legacy": true
   },
   {
+   "key": "SNARE/Marbles",
    "title": "Marbles",
    "subtitle": "",
    "className": "Snare",
@@ -441,6 +1014,7 @@
    "legacy": true
   },
   {
+   "key": "SNARE/MidnightDreams",
    "title": "midnightdreams",
    "subtitle": "",
    "className": "Snare",
@@ -451,6 +1025,7 @@
    "legacy": true
   },
   {
+   "key": "SNARE/Pangram",
    "title": "pangram",
    "subtitle": "",
    "className": "Snare",
@@ -461,6 +1036,7 @@
    "legacy": true
   },
   {
+   "key": "SNARE/RiteOfWay",
    "title": "riteofway",
    "subtitle": "",
    "className": "Snare",
@@ -471,6 +1047,7 @@
    "legacy": true
   },
   {
+   "key": "SNARE/RoutesToRoots",
    "title": "routestoroots",
    "subtitle": "",
    "className": "Snare",
@@ -481,6 +1058,7 @@
    "legacy": true
   },
   {
+   "key": "SNARE/Sapphire",
    "title": "sapphire",
    "subtitle": "",
    "className": "Snare",
@@ -491,6 +1069,7 @@
    "legacy": true
   },
   {
+   "key": "SNARE/SnowCone",
    "title": "snowcone",
    "subtitle": "",
    "className": "Snare",
@@ -501,6 +1080,7 @@
    "legacy": true
   },
   {
+   "key": "SNARE/SoftServe",
    "title": "softserve",
    "subtitle": "",
    "className": "Snare",
@@ -511,6 +1091,7 @@
    "legacy": true
   },
   {
+   "key": "SNARE/StairsToTheStars",
    "title": "stairstothestars",
    "subtitle": "",
    "className": "Snare",
@@ -521,6 +1102,7 @@
    "legacy": true
   },
   {
+   "key": "SNARE/StonesAndBones",
    "title": "stonesandbones",
    "subtitle": "",
    "className": "Snare",
@@ -531,6 +1113,7 @@
    "legacy": true
   },
   {
+   "key": "SNARE/Streaming",
    "title": "streaming",
    "subtitle": "",
    "className": "Snare",
@@ -541,6 +1124,7 @@
    "legacy": true
   },
   {
+   "key": "SNARE/TricksOfTheTrade",
    "title": "tricksofthetrade",
    "subtitle": "",
    "className": "Snare",
@@ -551,6 +1135,7 @@
    "legacy": true
   },
   {
+   "key": "SNARE/Wheelhouse",
    "title": "wheelhouse",
    "subtitle": "",
    "className": "Snare",
@@ -561,6 +1146,7 @@
    "legacy": true
   },
   {
+   "key": "TECHNIQUE/SwissArmyTriplets",
    "title": "swissarmytriplets",
    "subtitle": "",
    "className": "Technique",
@@ -569,6 +1155,132 @@
    "tags": [],
    "path": "PDF/Technique/swissarmytriplets.pdf",
    "legacy": true
+  },
+  {
+   "key": "TECHNIQUE/Sixlets-AIMM",
+   "title": "16th Note Triplets",
+   "subtitle": "Sextuplets / Sixlets",
+   "className": "Technique",
+   "pending": true
+  },
+  {
+   "key": "TECHNIQUE/Sixlets-Personal",
+   "title": "16th Note Triplets",
+   "subtitle": "Sextuplets / Sixlets",
+   "className": "Technique",
+   "pending": true
+  },
+  {
+   "key": "TECHNIQUE/4StrokeRuffs",
+   "title": "4-Stroke Ruffs",
+   "subtitle": "Single Stroke Four",
+   "className": "Technique",
+   "pending": true
+  },
+  {
+   "key": "TECHNIQUE/6 Stroke Rolls",
+   "title": "6-Stroke Rolls",
+   "subtitle": "",
+   "className": "Technique",
+   "pending": true
+  },
+  {
+   "key": "TECHNIQUE/ApplyingPrepStrokes",
+   "title": "Applying Prep Strokes",
+   "subtitle": "",
+   "className": "Technique",
+   "pending": true
+  },
+  {
+   "key": "TECHNIQUE/BassDrumDoubles",
+   "title": "Bass Drum Doubles",
+   "subtitle": "16th Note Triplets — Single Kick",
+   "className": "Technique",
+   "pending": true
+  },
+  {
+   "key": "TECHNIQUE/CompoundDiddleRudiments",
+   "title": "Compound Diddle Rudiments",
+   "subtitle": "",
+   "className": "Technique",
+   "pending": true
+  },
+  {
+   "key": "TECHNIQUE/DoubleStrokeRolls",
+   "title": "Double Stroke Rolls",
+   "subtitle": "",
+   "className": "Technique",
+   "pending": true
+  },
+  {
+   "key": "TECHNIQUE/EvenRolls",
+   "title": "Even Numbered Rolls",
+   "subtitle": "6-Stroke, 8-Stroke, 10-Stroke",
+   "className": "Technique",
+   "pending": true
+  },
+  {
+   "key": "TECHNIQUE/FlamAccents",
+   "title": "Flam Accents",
+   "subtitle": "Flamlets",
+   "className": "Technique",
+   "pending": true
+  },
+  {
+   "key": "TECHNIQUE/FlamDrags",
+   "title": "Flam Drags",
+   "subtitle": "",
+   "className": "Technique",
+   "pending": true
+  },
+  {
+   "key": "TECHNIQUE/FlamRelationships",
+   "title": "Flam Relationships",
+   "subtitle": "16th Notes",
+   "className": "Technique",
+   "pending": true
+  },
+  {
+   "key": "TECHNIQUE/FlamTaps",
+   "title": "Flam Taps",
+   "subtitle": "",
+   "className": "Technique",
+   "pending": true
+  },
+  {
+   "key": "TECHNIQUE/Flamacue",
+   "title": "Flamacue",
+   "subtitle": "",
+   "className": "Technique",
+   "pending": true
+  },
+  {
+   "key": "TECHNIQUE/Flams",
+   "title": "Flams",
+   "subtitle": "",
+   "className": "Technique",
+   "pending": true
+  },
+  {
+   "key": "TECHNIQUE/Paradiddle-Diddles",
+   "title": "Paradiddle-Diddles",
+   "subtitle": "",
+   "className": "Technique",
+   "pending": true
+  },
+  {
+   "key": "TECHNIQUE/PrepStrokes",
+   "title": "Prep Strokes",
+   "subtitle": "",
+   "className": "Technique",
+   "pending": true
+  },
+  {
+   "key": "TECHNIQUE/Warmups",
+   "title": "Warmups",
+   "subtitle": "",
+   "className": "Technique",
+   "pending": true
   }
  ]
 }
