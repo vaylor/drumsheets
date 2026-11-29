@@ -236,70 +236,103 @@
    "pending": true
   },
   {
-   "key": "DoubleBass/BellPatterns",
-   "title": "bellpatterns",
-   "subtitle": "",
+   "key": "DoubleBass/Sixteenth",
+   "title": "Double Bass",
+   "subtitle": "16th Notes",
    "className": "Double Bass",
-   "version": "",
-   "updated": "2025-08-22",
-   "tags": [],
-   "path": "PDF/DoubleBass/bellpatterns.pdf",
-   "legacy": true
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "sixteenth-notes",
+    "double-bass",
+    "quarter-notes",
+    "eighth-notes",
+    "china"
+   ],
+   "path": "PDF/DoubleBass/doublesixteenths.pdf"
   },
   {
-   "key": "DoubleBass/Sixteenth",
-   "title": "doublesixteenths",
-   "subtitle": "",
+   "key": "DoubleBass/BellPatterns",
+   "title": "Double Bass",
+   "subtitle": "Bell Patterns with Ghost Notes",
    "className": "Double Bass",
-   "version": "",
-   "updated": "2025-08-22",
-   "tags": [],
-   "path": "PDF/Funk/doublesixteenths.pdf",
-   "legacy": true
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "bell-patterns",
+    "ghost-notes",
+    "paradiddles",
+    "double-bass",
+    "sixteenth-notes"
+   ],
+   "path": "PDF/DoubleBass/bellpatterns.pdf"
   },
   {
    "key": "DoubleBass/DoubleTime",
-   "title": "doubletime",
-   "subtitle": "",
+   "title": "Double Bass",
+   "subtitle": "Double-Time Bell Patterns",
    "className": "Double Bass",
-   "version": "",
-   "updated": "2025-08-22",
-   "tags": [],
-   "path": "PDF/Funk/doubletime.pdf",
-   "legacy": true
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "bell-patterns",
+    "double-time",
+    "triplets",
+    "linear",
+    "double-bass"
+   ],
+   "path": "PDF/DoubleBass/doubletime.pdf"
   },
   {
    "key": "DoubleBass/HalfTimeBell",
-   "title": "halftime",
-   "subtitle": "",
+   "title": "Double Bass",
+   "subtitle": "Half-Time Bell Patterns with Ghost Notes – Triplets",
    "className": "Double Bass",
-   "version": "",
-   "updated": "2025-08-22",
-   "tags": [],
-   "path": "PDF/Funk/halftime.pdf",
-   "legacy": true
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "bell-patterns",
+    "half-time",
+    "ghost-notes",
+    "triplets",
+    "bembe",
+    "double-paradiddle",
+    "double-bass"
+   ],
+   "path": "PDF/DoubleBass/halftime.pdf"
   },
   {
    "key": "DoubleBass/HalfTimeGrooves",
-   "title": "halftimegrooves",
-   "subtitle": "",
+   "title": "Double Bass",
+   "subtitle": "Half-Time Grooves",
    "className": "Double Bass",
-   "version": "",
-   "updated": "2025-08-22",
-   "tags": [],
-   "path": "PDF/Funk/halftimegrooves.pdf",
-   "legacy": true
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "half-time",
+    "grooves",
+    "triplet-feel",
+    "three-four",
+    "double-bass"
+   ],
+   "path": "PDF/DoubleBass/halftimegrooves.pdf"
   },
   {
    "key": "DoubleBass/Running",
-   "title": "running",
-   "subtitle": "",
+   "title": "Double Bass",
+   "subtitle": "‘Running’ 16ths – Cymbal/Snare Patterns",
    "className": "Double Bass",
-   "version": "",
-   "updated": "2025-08-22",
-   "tags": [],
-   "path": "PDF/Funk/running.pdf",
-   "legacy": true
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "sixteenth-notes",
+    "running-16ths",
+    "ride-bell",
+    "half-time",
+    "double-time",
+    "double-bass"
+   ],
+   "path": "PDF/DoubleBass/running.pdf"
   },
   {
    "key": "Funk/CymbalPatterns",
@@ -1538,117 +1571,272 @@
    "legacy": true
   },
   {
-   "key": "Technique/SwissArmyTriplets",
-   "title": "swissarmytriplets",
-   "subtitle": "",
-   "className": "Technique",
-   "version": "",
-   "updated": "2025-08-23",
-   "tags": [],
-   "path": "PDF/Technique/swissarmytriplets.pdf",
-   "legacy": true
-  },
-  {
    "key": "Technique/Sixlets-AIMM",
    "title": "16th Note Triplets",
-   "subtitle": "Sextuplets / Sixlets",
+   "subtitle": "Sextuplets / Sixlets – AIMM Version",
    "className": "Technique",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "sixteenth-note-triplets",
+    "sextuplets",
+    "sixlets",
+    "drop-catch",
+    "aimm",
+    "technique"
+   ],
+   "path": "PDF/Technique/sixlets-aimm.pdf"
   },
   {
    "key": "Technique/Sixlets-Personal",
    "title": "16th Note Triplets",
-   "subtitle": "Sextuplets / Sixlets",
+   "subtitle": "Sextuplets / Sixlets – Personal Version",
    "className": "Technique",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "sixteenth-note-triplets",
+    "sextuplets",
+    "sixlets",
+    "drop-catch",
+    "technique"
+   ],
+   "path": "PDF/Technique/sixlets.pdf"
   },
   {
    "key": "Technique/4StrokeRuffs",
    "title": "4-Stroke Ruffs",
    "subtitle": "Single Stroke Four",
    "className": "Technique",
-   "pending": true
-  },
-  {
-   "key": "Technique/6 Stroke Rolls",
-   "title": "6-Stroke Rolls",
-   "subtitle": "",
-   "className": "Technique",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "four-stroke-ruffs",
+    "single-stroke-four",
+    "prep-strokes",
+    "rudiments",
+    "technique"
+   ],
+   "path": "PDF/Technique/4strokeruffs.pdf"
   },
   {
    "key": "Technique/ApplyingPrepStrokes",
    "title": "Applying Prep Strokes",
    "subtitle": "",
    "className": "Technique",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "prep-strokes",
+    "full-down-up-tap",
+    "paradiddle",
+    "double-paradiddle",
+    "accents",
+    "technique"
+   ],
+   "path": "PDF/Technique/applyingprepstrokes.pdf"
   },
   {
    "key": "Technique/BassDrumDoubles",
    "title": "Bass Drum Doubles",
-   "subtitle": "16th Note Triplets — Single Kick",
+   "subtitle": "16th Note Triplets – Single Kick",
    "className": "Technique",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "bass-drum",
+    "doubles",
+    "sixteenth-note-triplets",
+    "single-kick",
+    "hi-hat",
+    "technique"
+   ],
+   "path": "PDF/Technique/bassdrumdoubles.pdf"
   },
   {
    "key": "Technique/CompoundDiddleRudiments",
    "title": "Compound Diddle Rudiments",
    "subtitle": "",
    "className": "Technique",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "double-paradiddle",
+    "paradiddle-diddle",
+    "paradiddle",
+    "accents",
+    "rudiments",
+    "technique"
+   ],
+   "path": "PDF/Technique/CompoundDiddleRudiments.pdf"
   },
   {
    "key": "Technique/DoubleStrokeRolls",
    "title": "Double Stroke Rolls",
    "subtitle": "",
    "className": "Technique",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "double-stroke-rolls",
+    "rebound",
+    "roll-grid",
+    "rudiments",
+    "technique"
+   ],
+   "path": "PDF/Technique/doublestroke.pdf"
   },
   {
    "key": "Technique/EvenRolls",
    "title": "Even Numbered Rolls",
    "subtitle": "6-Stroke, 8-Stroke, 10-Stroke",
    "className": "Technique",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "six-stroke-roll",
+    "eight-stroke-roll",
+    "ten-stroke-roll",
+    "bookend-accents",
+    "rolls",
+    "technique"
+   ],
+   "path": "PDF/Technique/evenroll.pdf"
   },
   {
    "key": "Technique/FlamAccents",
    "title": "Flam Accents",
    "subtitle": "Flamlets",
    "className": "Technique",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "flam-accents",
+    "flamlets",
+    "flams",
+    "triplets",
+    "polyrhythm",
+    "technique"
+   ],
+   "path": "PDF/Technique/flamaccents.pdf"
   },
   {
    "key": "Technique/FlamDrags",
    "title": "Flam Drags",
    "subtitle": "",
    "className": "Technique",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "flam-drags",
+    "flam-accents",
+    "drags",
+    "flam-taps",
+    "flamadiddle",
+    "technique"
+   ],
+   "path": "PDF/Technique/flamdrags.pdf"
   },
   {
-   "key": "Technique/FlamRelationships",
+   "key": "Technique/FlamRelationshipsSixteenths",
    "title": "Flam Relationships",
    "subtitle": "16th Notes",
    "className": "Technique",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "flamadiddle",
+    "flammed-mill",
+    "flams",
+    "sixteenth-notes",
+    "technique"
+   ],
+   "path": "PDF/Technique/flamrelationships-sixteenths.pdf"
+  },
+  {
+   "key": "Technique/FlamRelationshipsTriplets",
+   "title": "Flam Relationships",
+   "subtitle": "Triplets",
+   "className": "Technique",
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "flam-accents",
+    "swiss-army-triplets",
+    "flams",
+    "triplets",
+    "technique"
+   ],
+   "path": "PDF/Technique/flamrelationships-triplets.pdf"
   },
   {
    "key": "Technique/FlamTaps",
    "title": "Flam Taps",
    "subtitle": "",
    "className": "Technique",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "flam-taps",
+    "flams",
+    "swing",
+    "paradiddle",
+    "technique"
+   ],
+   "path": "PDF/Technique/flamtaps.pdf"
   },
   {
    "key": "Technique/Flamacue",
    "title": "Flamacue",
    "subtitle": "",
    "className": "Technique",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "flamacue",
+    "flams",
+    "flamadiddle",
+    "drags",
+    "rudiments",
+    "technique"
+   ],
+   "path": "PDF/Technique/flamacue.pdf"
   },
   {
    "key": "Technique/Flams",
    "title": "Flams",
+   "subtitle": "",
+   "className": "Technique",
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "flams",
+    "grace-notes",
+    "up-down-strokes",
+    "rudiments",
+    "technique"
+   ],
+   "path": "PDF/Technique/flams.pdf"
+  },
+  {
+   "key": "Technique/SwissArmyTriplets",
+   "title": "Swiss Army Triplets",
+   "subtitle": "Swisslets",
+   "className": "Technique",
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "swiss-army-triplets",
+    "swisslets",
+    "flams",
+    "flam-accents",
+    "technique"
+   ],
+   "path": "PDF/Technique/swissarmytriplets.pdf"
+  },
+  {
+   "key": "Technique/6 Stroke Rolls",
+   "title": "6-Stroke Rolls",
    "subtitle": "",
    "className": "Technique",
    "pending": true
