@@ -451,6 +451,40 @@
    "pending": true
   },
   {
+   "key": "Jazz/JazzCompingIn5ThreePage",
+   "title": "Jazz Comping in 5",
+   "subtitle": "3-Page Version",
+   "className": "Jazz",
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "jazz",
+    "five-four",
+    "comping",
+    "ride-patterns",
+    "snare",
+    "toms"
+   ],
+   "path": "PDF/Jazz/jc5-3p.pdf"
+  },
+  {
+   "key": "Jazz/JazzCompingIn5",
+   "title": "Jazz Comping in 5",
+   "subtitle": "4-Page Version",
+   "className": "Jazz",
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "jazz",
+    "five-four",
+    "comping",
+    "ride-patterns",
+    "snare",
+    "toms"
+   ],
+   "path": "PDF/Jazz/jc5.pdf"
+  },
+  {
    "key": "Jazz/WarmupsP1",
    "title": "Jazz Warmups",
    "subtitle": "",
@@ -532,13 +566,6 @@
    "pending": true
   },
   {
-   "key": "Jazz/JazzCompingIn5",
-   "title": "Jazz Comping in 5",
-   "subtitle": "",
-   "className": "Jazz",
-   "pending": true
-  },
-  {
    "key": "Jazz/Warmups",
    "title": "Jazz Warmups",
    "subtitle": "",
@@ -598,6 +625,54 @@
    "path": "PDF/Latin/bossa.pdf"
   },
   {
+   "key": "Latin/RumbaClave8thsAnd16ths",
+   "title": "Latin Comping",
+   "subtitle": "3-2 Rumba Clave, 8ths & 16ths",
+   "className": "Latin",
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "rumba-clave",
+    "three-two-clave",
+    "comping",
+    "cowbell",
+    "sixteenth-notes",
+    "latin"
+   ],
+   "path": "PDF/Latin/lc1.pdf"
+  },
+  {
+   "key": "Latin/RumbaClave8thsAndDisplaced16ths",
+   "title": "Latin Comping",
+   "subtitle": "3-2 Rumba Clave, 8ths & Displaced 16ths",
+   "className": "Latin",
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "rumba-clave",
+    "three-two-clave",
+    "comping",
+    "displaced-sixteenths",
+    "latin"
+   ],
+   "path": "PDF/Latin/lc2.pdf"
+  },
+  {
+   "key": "Latin/Cascara8thsAnd16ths",
+   "title": "Latin Comping",
+   "subtitle": "Cascara, 8ths & 16ths",
+   "className": "Latin",
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "cascara",
+    "comping",
+    "sixteenth-notes",
+    "latin"
+   ],
+   "path": "PDF/Latin/lc3.pdf"
+  },
+  {
    "key": "Latin/Afro Cuban",
    "title": "Afro-Cuban",
    "subtitle": "",
@@ -636,13 +711,6 @@
    "key": "Latin/Guaguanco",
    "title": "Guaguanco",
    "subtitle": "",
-   "className": "Latin",
-   "pending": true
-  },
-  {
-   "key": "Latin/Lating Comping",
-   "title": "Latin Comping",
-   "subtitle": "3-2 Rumba Clave, 8ths & 16ths",
    "className": "Latin",
    "pending": true
   },
