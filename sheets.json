@@ -1281,36 +1281,59 @@
   },
   {
    "key": "Snare/AllRise",
-   "title": "allrise",
+   "title": "All Rise",
    "subtitle": "",
    "className": "Snare",
-   "version": "",
-   "updated": "2025-08-23",
-   "tags": [],
-   "path": "PDF/Snare/allrise.pdf",
-   "legacy": true
+   "version": "1.0",
+   "updated": "2026-11-29",
+   "tags": [
+    "snare-solo",
+    "compound-meter",
+    "flams",
+    "drags",
+    "rolls",
+    "tuplets",
+    "dynamics",
+    "snare"
+   ],
+   "path": "PDF/Snare/allrise.pdf"
   },
   {
    "key": "Snare/BeatTheHeat",
-   "title": "beattheheat",
+   "title": "Beat The Heat",
    "subtitle": "",
    "className": "Snare",
-   "version": "",
-   "updated": "2025-08-23",
-   "tags": [],
-   "path": "PDF/Snare/beattheheat.pdf",
-   "legacy": true
+   "version": "1.0",
+   "updated": "2026-11-29",
+   "tags": [
+    "snare-solo",
+    "odd-meter",
+    "mixed-meter",
+    "flams",
+    "rolls",
+    "tuplets",
+    "dynamics",
+    "snare"
+   ],
+   "path": "PDF/Snare/beattheheat.pdf"
   },
   {
    "key": "Snare/BLUEtiful",
-   "title": "bluetiful",
+   "title": "BLUEtiful",
    "subtitle": "",
    "className": "Snare",
-   "version": "",
-   "updated": "2025-08-23",
-   "tags": [],
-   "path": "PDF/Snare/bluetiful.pdf",
-   "legacy": true
+   "version": "1.0",
+   "updated": "2026-11-29",
+   "tags": [
+    "snare-solo",
+    "swing",
+    "flams",
+    "rolls",
+    "triplets",
+    "dynamics",
+    "snare"
+   ],
+   "path": "PDF/Snare/bluetiful.pdf"
   },
   {
    "key": "Snare/Clockwise",
