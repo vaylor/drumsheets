@@ -1355,25 +1355,42 @@
   },
   {
    "key": "Snare/CodeToJoy",
-   "title": "codetojoy",
+   "title": "Code To Joy",
    "subtitle": "",
    "className": "Snare",
-   "version": "",
-   "updated": "2025-08-23",
-   "tags": [],
-   "path": "PDF/Snare/codetojoy.pdf",
-   "legacy": true
+   "version": "1.0",
+   "updated": "2026-11-29",
+   "tags": [
+    "snare-solo",
+    "mixed-meter",
+    "flams",
+    "paradiddles",
+    "cross-rhythms",
+    "quintuplets",
+    "rolls",
+    "dynamics",
+    "snare"
+   ],
+   "path": "PDF/Snare/codetojoy.pdf"
   },
   {
    "key": "Snare/DicerSnares",
-   "title": "dicersnares",
+   "title": "Dicer Snares",
    "subtitle": "",
    "className": "Snare",
-   "version": "",
-   "updated": "2025-08-23",
-   "tags": [],
-   "path": "PDF/Snare/dicersnares.pdf",
-   "legacy": true
+   "version": "1.0",
+   "updated": "2026-11-29",
+   "tags": [
+    "snare-solo",
+    "mixed-meter",
+    "flams",
+    "flam-accents",
+    "flam-taps",
+    "sextuplets",
+    "rolls",
+    "snare"
+   ],
+   "path": "PDF/Snare/dicersnares.pdf"
   },
   {
    "key": "Snare/DontSleepOnIt",
