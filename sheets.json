@@ -37,6 +37,23 @@
    "path": "PDF/ChopShop/32ndnotediddles.pdf"
   },
   {
+   "key": "ChopShop/BeatDisplacement16thNotes",
+   "title": "Beat Displacement",
+   "subtitle": "16th Notes",
+   "className": "Chop Shop",
+   "version": "1.0",
+   "updated": "2026-11-29",
+   "tags": [
+    "beat-displacement",
+    "grooves",
+    "16th-notes",
+    "hi-hat",
+    "ride",
+    "chop-shop"
+   ],
+   "path": "PDF/ChopShop/beatdisplacement16th.pdf"
+  },
+  {
    "key": "ChopShop/Cross Rhythms",
    "title": "Cross-Rhythms",
    "subtitle": "",
@@ -86,13 +103,6 @@
     "chop-shop"
    ],
    "path": "PDF/ChopShop/oddgroupings.pdf"
-  },
-  {
-   "key": "ChopShop/BeatDisplacement16thNotes",
-   "title": "Beat Displacement 16th Notes",
-   "subtitle": "",
-   "className": "Chop Shop",
-   "pending": true
   },
   {
    "key": "ChopShop/Odd Meter Quarter Note Pulse",
