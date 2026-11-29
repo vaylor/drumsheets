@@ -1511,17 +1511,6 @@
    "path": "PDF/Snare/halfandhalf.pdf"
   },
   {
-   "key": "",
-   "title": "half_half",
-   "subtitle": "",
-   "className": "Snare",
-   "version": "",
-   "updated": "2025-01-03",
-   "tags": [],
-   "path": "PDF/Snare/half_half.pdf",
-   "legacy": true
-  },
-  {
    "key": "Snare/HonorRoll",
    "title": "Honor Roll",
    "subtitle": "",
