@@ -670,46 +670,428 @@
    "pending": true
   },
   {
-   "key": "Reading/BasicRockBeats",
+   "key": "Reading/BasicRockBeats16ths",
    "title": "Basic Rock Beats",
    "subtitle": "1-Handed 16th Notes On Hi-Hat",
    "className": "Reading",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "rock",
+    "beats",
+    "sixteenth-notes",
+    "hi-hat",
+    "reading"
+   ],
+   "path": "PDF/Reading/brb-16.pdf"
+  },
+  {
+   "key": "Reading/BasicRockBeats16thsTwoHanded",
+   "title": "Basic Rock Beats",
+   "subtitle": "2-Handed 16th Notes On Hi-Hat",
+   "className": "Reading",
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "rock",
+    "beats",
+    "sixteenth-notes",
+    "two-handed",
+    "hi-hat",
+    "reading"
+   ],
+   "path": "PDF/Reading/brb-162.pdf"
+  },
+  {
+   "key": "Reading/BasicRockBeats8ths",
+   "title": "Basic Rock Beats",
+   "subtitle": "8th Notes On Hi-Hat",
+   "className": "Reading",
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "rock",
+    "beats",
+    "eighth-notes",
+    "hi-hat",
+    "reading"
+   ],
+   "path": "PDF/Reading/brb-8.pdf"
+  },
+  {
+   "key": "Reading/BasicRockBeatsRide",
+   "title": "Basic Rock Beats",
+   "subtitle": "8ths on Ride / Stepped Quarters On Hi-Hat",
+   "className": "Reading",
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "rock",
+    "beats",
+    "ride-cymbal",
+    "stepped-hi-hat",
+    "reading"
+   ],
+   "path": "PDF/Reading/brb-s.pdf"
+  },
+  {
+   "key": "Reading/BasicRockBeatsQuarters",
+   "title": "Basic Rock Beats",
+   "subtitle": "Quarter Notes On Hi-Hat",
+   "className": "Reading",
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "rock",
+    "beats",
+    "quarter-notes",
+    "hi-hat",
+    "reading"
+   ],
+   "path": "PDF/Reading/brb-4.pdf"
+  },
+  {
+   "key": "Reading/BasicRockBeatsUpbeats",
+   "title": "Basic Rock Beats",
+   "subtitle": "Upbeats On Hi-Hat",
+   "className": "Reading",
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "rock",
+    "beats",
+    "upbeats",
+    "hi-hat",
+    "reading"
+   ],
+   "path": "PDF/Reading/brb-o.pdf"
   },
   {
    "key": "Reading/TheoryGuide",
    "title": "Basics of Reading Rhythm",
    "subtitle": "",
    "className": "Reading",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "theory",
+    "reading",
+    "note-values",
+    "counting",
+    "time-signatures",
+    "notation"
+   ],
+   "path": "PDF/Reading/theoryguide.pdf"
   },
   {
    "key": "Reading/Beelzebub",
    "title": "Beelzebub",
    "subtitle": "",
    "className": "Reading",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "bill-bruford",
+    "odd-meter",
+    "nine-eight",
+    "paradiddles",
+    "groove",
+    "reading"
+   ],
+   "path": "PDF/Reading/beelzebub.pdf"
   },
   {
    "key": "Reading/BoDiddley",
    "title": "Bo Diddley Beat",
-   "subtitle": "",
+   "subtitle": "Extended Version",
    "className": "Reading",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "bo-diddley",
+    "groove",
+    "clave",
+    "floor-tom",
+    "fills",
+    "reading"
+   ],
+   "path": "PDF/Reading/bodiddley.pdf"
   },
   {
-   "key": "Reading/DrumSetReading",
+   "key": "Reading/DrumSetReading1a",
    "title": "Drum Set Reading",
-   "subtitle": "",
+   "subtitle": "1A",
    "className": "Reading",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "reading",
+    "drum-set",
+    "snare-line",
+    "ride-cymbal"
+   ],
+   "path": "PDF/Reading/drum-set-reading-1a.pdf"
   },
   {
-   "key": "Reading/DrumSetReadingWarmups",
+   "key": "Reading/DrumSetReading1b",
+   "title": "Drum Set Reading",
+   "subtitle": "1B",
+   "className": "Reading",
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "reading",
+    "drum-set",
+    "snare-line"
+   ],
+   "path": "PDF/Reading/drum-set-reading-1b.pdf"
+  },
+  {
+   "key": "Reading/DrumSetReading2",
+   "title": "Drum Set Reading",
+   "subtitle": "2",
+   "className": "Reading",
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "reading",
+    "drum-set",
+    "snare-line",
+    "sixteenth-notes"
+   ],
+   "path": "PDF/Reading/drum-set-reading-2.pdf"
+  },
+  {
+   "key": "Reading/DrumSetReadingWarmups5",
+   "title": "Drum Set Reading – Warmups",
+   "subtitle": "1e& on hi-hat",
+   "className": "Reading",
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "reading",
+    "drum-set",
+    "warmup",
+    "cymbal-patterns"
+   ],
+   "path": "PDF/Reading/drum-set-reading-warmups-5.pdf"
+  },
+  {
+   "key": "Reading/DrumSetReadingWarmups7",
+   "title": "Drum Set Reading – Warmups",
+   "subtitle": "1e& on ride, step upbeats on hi-hat",
+   "className": "Reading",
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "reading",
+    "drum-set",
+    "warmup",
+    "cymbal-patterns"
+   ],
+   "path": "PDF/Reading/drum-set-reading-warmups-7.pdf"
+  },
+  {
+   "key": "Reading/DrumSetReadingWarmups8",
+   "title": "Drum Set Reading – Warmups",
+   "subtitle": "8ths on ride, upbeats on hi-hat",
+   "className": "Reading",
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "reading",
+    "drum-set",
+    "warmup",
+    "cymbal-patterns"
+   ],
+   "path": "PDF/Reading/reading2a.pdf"
+  },
+  {
+   "key": "Reading/DrumSetReadingWarmups1",
    "title": "Drum Set Reading – Warmups",
    "subtitle": "Cymbal Pattern #1: 16ths on ride, step quarters on hi-hat",
    "className": "Reading",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "reading",
+    "drum-set",
+    "warmup",
+    "cymbal-patterns"
+   ],
+   "path": "PDF/Reading/drum-set-reading-warmups-1.pdf"
+  },
+  {
+   "key": "Reading/DrumSetReadingWarmups2",
+   "title": "Drum Set Reading – Warmups",
+   "subtitle": "Cymbal Pattern #2: 8ths on ride, step quarters on hi-hat",
+   "className": "Reading",
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "reading",
+    "drum-set",
+    "warmup",
+    "cymbal-patterns"
+   ],
+   "path": "PDF/Reading/drum-set-reading-warmups-2.pdf"
+  },
+  {
+   "key": "Reading/DrumSetReadingWarmups3",
+   "title": "Drum Set Reading – Warmups",
+   "subtitle": "Cymbal Pattern #3: quarters on ride, step 8ths on hi-hat",
+   "className": "Reading",
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "reading",
+    "drum-set",
+    "warmup",
+    "cymbal-patterns"
+   ],
+   "path": "PDF/Reading/drum-set-reading-warmups-3.pdf"
+  },
+  {
+   "key": "Reading/DrumSetReadingWarmups4",
+   "title": "Drum Set Reading – Warmups",
+   "subtitle": "Cymbal Pattern #4: upbeats on ride, step 8ths on hi-hat",
+   "className": "Reading",
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "reading",
+    "drum-set",
+    "warmup",
+    "cymbal-patterns"
+   ],
+   "path": "PDF/Reading/drum-set-reading-warmups-4.pdf"
+  },
+  {
+   "key": "Reading/DrumSetReadingWarmups6",
+   "title": "Drum Set Reading – Warmups",
+   "subtitle": "Samba pattern on ride, step upbeats on hi-hat",
+   "className": "Reading",
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "reading",
+    "drum-set",
+    "warmup",
+    "cymbal-patterns"
+   ],
+   "path": "PDF/Reading/drum-set-reading-warmups-6.pdf"
+  },
+  {
+   "key": "Reading/Origami",
+   "title": "Origami",
+   "subtitle": "",
+   "className": "Reading",
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "solo",
+    "drum-set",
+    "score",
+    "rolls",
+    "drags",
+    "reading"
+   ],
+   "path": "PDF/Reading/origami.pdf"
+  },
+  {
+   "key": "Reading/ReadingRhythm",
+   "title": "Reading Rhythm",
+   "subtitle": "Snare Line",
+   "className": "Reading",
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "reading",
+    "snare",
+    "counting",
+    "sticking"
+   ],
+   "path": "PDF/Reading/readingrhythm.pdf"
+  },
+  {
+   "key": "Reading/RudimentalEtude1",
+   "title": "Rudimental Snare Drum Etude #1",
+   "subtitle": "",
+   "className": "Reading",
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "rudimental",
+    "snare",
+    "etude",
+    "solo",
+    "reading"
+   ],
+   "path": "PDF/Reading/rudimental-etude-1.pdf"
+  },
+  {
+   "key": "Reading/RudimentalEtude2",
+   "title": "Rudimental Snare Drum Etude #2",
+   "subtitle": "",
+   "className": "Reading",
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "rudimental",
+    "snare",
+    "etude",
+    "solo",
+    "reading"
+   ],
+   "path": "PDF/Reading/rudimental-etude-2.pdf"
+  },
+  {
+   "key": "Reading/RudimentalEtude3",
+   "title": "Rudimental Snare Drum Etude #3",
+   "subtitle": "",
+   "className": "Reading",
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "rudimental",
+    "snare",
+    "etude",
+    "solo",
+    "reading"
+   ],
+   "path": "PDF/Reading/rudimental-etude-3.pdf"
+  },
+  {
+   "key": "Reading/RudimentalEtude4",
+   "title": "Rudimental Snare Drum Etude #4",
+   "subtitle": "",
+   "className": "Reading",
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "rudimental",
+    "snare",
+    "etude",
+    "solo",
+    "reading"
+   ],
+   "path": "PDF/Reading/rud04.pdf"
+  },
+  {
+   "key": "Reading/RudimentalEtude5",
+   "title": "Rudimental Snare Drum Etude #5",
+   "subtitle": "",
+   "className": "Reading",
+   "version": "1.0",
+   "updated": "2026-11-28",
+   "tags": [
+    "rudimental",
+    "snare",
+    "etude",
+    "solo",
+    "reading"
+   ],
+   "path": "PDF/Reading/rud05.pdf"
   },
   {
    "key": "Reading/New Breed Warmups",
@@ -721,27 +1103,6 @@
   {
    "key": "Reading/New Breed Practice",
    "title": "New Breed Practice",
-   "subtitle": "",
-   "className": "Reading",
-   "pending": true
-  },
-  {
-   "key": "Reading/Origami",
-   "title": "Origami",
-   "subtitle": "",
-   "className": "Reading",
-   "pending": true
-  },
-  {
-   "key": "Reading/ReadingRhythm",
-   "title": "Reading Rhythm",
-   "subtitle": "Snare Line",
-   "className": "Reading",
-   "pending": true
-  },
-  {
-   "key": "Reading/RudimentalEtudes",
-   "title": "Rudimental Snare Drum Etude #1",
    "subtitle": "",
    "className": "Reading",
    "pending": true
