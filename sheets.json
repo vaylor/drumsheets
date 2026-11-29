@@ -109,7 +109,17 @@
    "title": "Odd-Meter",
    "subtitle": "Quarter Note Pulse",
    "className": "Chop Shop",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-29",
+   "tags": [
+    "odd-meter",
+    "7-8",
+    "grooves",
+    "samba",
+    "ghost-notes",
+    "chop-shop"
+   ],
+   "path": "PDF/ChopShop/oddmeter.pdf"
   },
   {
    "key": "ChopShop/Sweeps",
