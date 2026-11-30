@@ -534,6 +534,23 @@
    "path": "PDF/DoubleBass/running.pdf"
   },
   {
+   "key": "Funk/Color Complex",
+   "title": "Color Complex",
+   "subtitle": "",
+   "className": "Funk",
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "funk",
+    "garibaldi",
+    "ghost-notes",
+    "hi-hat-accents",
+    "linear",
+    "paradiddles"
+   ],
+   "path": "PDF/Funk/colorcomplex.pdf"
+  },
+  {
    "key": "Funk/CymbalPatterns",
    "title": "Cymbal Patterns",
    "subtitle": "Ride Cymbal and Hi-Hat",
@@ -552,102 +569,244 @@
    "path": "PDF/Funk/cymbalpatterns.pdf"
   },
   {
-   "key": "Funk/Color Complex",
-   "title": "Color Complex",
-   "subtitle": "",
-   "className": "Funk",
-   "pending": true
-  },
-  {
    "key": "Funk/Funk Book",
    "title": "Funk Book",
    "subtitle": "",
    "className": "Funk",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "funk",
+    "grooves",
+    "book-references",
+    "transcriptions"
+   ],
+   "path": "PDF/Funk/funkbook.pdf"
   },
   {
    "key": "Funk/Funk Shuffle",
    "title": "Funk Shuffle",
    "subtitle": "",
    "className": "Funk",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "funk",
+    "shuffle",
+    "swing",
+    "16th-note-triplets",
+    "ghost-notes",
+    "open-hi-hat"
+   ],
+   "path": "PDF/Funk/funkshuffle.pdf"
   },
   {
    "key": "Funk/Funk Transcriptions I",
    "title": "Funk Transcriptions",
    "subtitle": "1-Bar Phrases",
    "className": "Funk",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "funk",
+    "transcriptions",
+    "james-brown",
+    "jabo-starks",
+    "ghost-notes",
+    "open-hi-hat"
+   ],
+   "path": "PDF/Funk/funktranscriptions1.pdf"
   },
   {
    "key": "Funk/Funk Transcriptions II",
    "title": "Funk Transcriptions",
    "subtitle": "2-Bar Phrases, Displaced 8ths",
    "className": "Funk",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "funk",
+    "transcriptions",
+    "james-brown",
+    "clyde-stubblefield",
+    "roger-hawkins",
+    "jabo-starks",
+    "displaced-backbeat"
+   ],
+   "path": "PDF/Funk/funktranscriptions2.pdf"
   },
   {
    "key": "Funk/Funk Transcriptions III",
    "title": "Funk Transcriptions",
    "subtitle": "2-Bar Phrases, No Ghost Notes",
    "className": "Funk",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "funk",
+    "transcriptions",
+    "james-brown",
+    "kool-and-the-gang",
+    "clyde-stubblefield",
+    "jabo-starks"
+   ],
+   "path": "PDF/Funk/funktranscriptions3.pdf"
   },
   {
    "key": "Funk/Funk Transcriptions IV",
    "title": "Funk Transcriptions",
    "subtitle": "Advanced 2-Bar Phrases",
    "className": "Funk",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "funk",
+    "transcriptions",
+    "james-brown",
+    "jabo-starks",
+    "clyde-stubblefield",
+    "son-clave"
+   ],
+   "path": "PDF/Funk/funktranscriptions4.pdf"
   },
   {
    "key": "Funk/Inverted Paradiddles",
    "title": "Inverted Paradiddles",
-   "subtitle": "“Diddle in the Middle”",
+   "subtitle": "\\\"Diddle in the Middle\\\"",
    "className": "Funk",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "funk",
+    "inverted-paradiddles",
+    "rudiments",
+    "grooves",
+    "ghost-notes",
+    "open-hi-hat"
+   ],
+   "path": "PDF/Funk/invertedparadiddles.pdf"
   },
   {
    "key": "Funk/Linear",
    "title": "Linear",
    "subtitle": "",
    "className": "Funk",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "funk",
+    "linear",
+    "grooves",
+    "hi-hat-accents",
+    "32nd-notes",
+    "hi-hat-foot"
+   ],
+   "path": "PDF/Funk/linear.pdf"
   },
   {
    "key": "Funk/Linear Bass Drum HiHat Grooves",
    "title": "Linear",
    "subtitle": "Bass Drum/Hi-Hat Grooves",
    "className": "Funk",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "funk",
+    "linear",
+    "grooves",
+    "bass-drum",
+    "hi-hat",
+    "accents"
+   ],
+   "path": "PDF/Funk/linearbasshihat.pdf"
   },
   {
    "key": "Funk/Linear Transcriptions",
    "title": "Linear Transcriptions",
    "subtitle": "",
    "className": "Funk",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "funk",
+    "linear",
+    "transcriptions",
+    "garibaldi",
+    "gadd",
+    "mike-clark",
+    "dennis-chambers",
+    "bruford",
+    "odd-meter"
+   ],
+   "path": "PDF/Funk/lineartranscriptions.pdf"
   },
   {
    "key": "Funk/Paradiddle Grooves",
    "title": "Paradiddle Grooves",
    "subtitle": "",
    "className": "Funk",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "funk",
+    "paradiddles",
+    "rudiments",
+    "grooves",
+    "ghost-notes"
+   ],
+   "path": "PDF/Funk/paradiddlegrooves.pdf"
   },
   {
    "key": "Funk/Purdie Shuffle",
    "title": "Purdie Shuffle",
    "subtitle": "",
    "className": "Funk",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "funk",
+    "shuffle",
+    "purdie-shuffle",
+    "half-time",
+    "triplets",
+    "ghost-notes"
+   ],
+   "path": "PDF/Funk/purdieshuffle.pdf"
+  },
+  {
+   "key": "Funk/PurdieShuffleTruncated",
+   "title": "Purdie Shuffle",
+   "subtitle": "",
+   "className": "Funk",
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "funk",
+    "shuffle",
+    "purdie-shuffle",
+    "half-time",
+    "triplets",
+    "ghost-notes"
+   ],
+   "path": "PDF/Funk/purdieshuffletruncated.pdf"
   },
   {
    "key": "Funk/Upbeat Groove",
    "title": "Upbeat Groove",
    "subtitle": "",
    "className": "Funk",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "funk",
+    "upbeat",
+    "samba",
+    "comping",
+    "grooves",
+    "toms",
+    "bell"
+   ],
+   "path": "PDF/Funk/upbeatgroove.pdf"
   },
   {
    "key": "Jazz/JazzCompingIn5ThreePage",
