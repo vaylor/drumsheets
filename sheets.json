@@ -2304,6 +2304,24 @@
    "path": "PDF/Technique/paradiddlediddles.pdf"
   },
   {
+   "key": "Technique/PrepStrokes",
+   "title": "Prep Strokes",
+   "subtitle": "",
+   "className": "Technique",
+   "version": "1.0",
+   "updated": "2026-11-29",
+   "tags": [
+    "prep-strokes",
+    "full-stroke",
+    "down-stroke",
+    "tap-stroke",
+    "up-stroke",
+    "dynamics",
+    "technique"
+   ],
+   "path": "PDF/Technique/prepstrokes.pdf"
+  },
+  {
    "key": "Technique/SwissArmyTriplets",
    "title": "Swiss Army Triplets",
    "subtitle": "Swisslets",
@@ -2337,13 +2355,6 @@
     "technique"
    ],
    "path": "PDF/Technique/warmups.pdf"
-  },
-  {
-   "key": "Technique/PrepStrokes",
-   "title": "Prep Strokes",
-   "subtitle": "",
-   "className": "Technique",
-   "pending": true
   }
  ]
 }
