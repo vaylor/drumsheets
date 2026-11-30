@@ -2320,15 +2320,27 @@
    "path": "PDF/Technique/swissarmytriplets.pdf"
   },
   {
-   "key": "Technique/PrepStrokes",
-   "title": "Prep Strokes",
-   "subtitle": "",
-   "className": "Technique",
-   "pending": true
-  },
-  {
    "key": "Technique/Warmups",
    "title": "Warmups",
+   "subtitle": "",
+   "className": "Technique",
+   "version": "1.0",
+   "updated": "2026-11-29",
+   "tags": [
+    "warmups",
+    "augmentation",
+    "diminution",
+    "three-over-four",
+    "paradiddles",
+    "backward-paradiddles",
+    "accents",
+    "technique"
+   ],
+   "path": "PDF/Technique/warmups.pdf"
+  },
+  {
+   "key": "Technique/PrepStrokes",
+   "title": "Prep Strokes",
    "subtitle": "",
    "className": "Technique",
    "pending": true
