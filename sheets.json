@@ -143,7 +143,17 @@
    "title": "Syncopation",
    "subtitle": "Inverted Paradiddles",
    "className": "Chop Shop",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-29",
+   "tags": [
+    "syncopation",
+    "reading",
+    "inverted-paradiddles",
+    "grooves",
+    "hi-hat",
+    "chop-shop"
+   ],
+   "path": "PDF/ChopShop/syncip.pdf"
   },
   {
    "key": "ChopShop/Syncopation Soloing 16th Notes",
