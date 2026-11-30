@@ -223,6 +223,24 @@
    "path": "PDF/Click/bodiddley.pdf"
   },
   {
+   "key": "Click/Click 3-4 Modulation",
+   "title": "Click",
+   "subtitle": "Rhythmic Illusion - Metric Modulation (3:4)",
+   "className": "Click",
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "click",
+    "metric-modulation",
+    "polyrhythm",
+    "three-over-four",
+    "dotted-eighths",
+    "rhythmic-illusion",
+    "groove"
+   ],
+   "path": "PDF/Click/modulation34.pdf"
+  },
+  {
    "key": "Click/Train Beat",
    "title": "Train Beat",
    "subtitle": "Two Beat",
@@ -264,13 +282,6 @@
    "key": "Click/Click 6-8 Superimposition",
    "title": "Click",
    "subtitle": "Rhythmic Illusion – Metric Modulation ( : )",
-   "className": "Click",
-   "pending": true
-  },
-  {
-   "key": "Click/Click 3-4 Modulation",
-   "title": "Click",
-   "subtitle": "Rhythmic Illusion – Metric Modulation (3:4)",
    "className": "Click",
    "pending": true
   },
