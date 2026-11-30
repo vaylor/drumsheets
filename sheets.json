@@ -223,6 +223,58 @@
    "path": "PDF/Click/bodiddley.pdf"
   },
   {
+   "key": "Click/Click Feel",
+   "title": "Click",
+   "subtitle": "Feel",
+   "className": "Click",
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "click",
+    "time-feel",
+    "behind-the-beat",
+    "ahead-of-the-beat",
+    "groove",
+    "rock"
+   ],
+   "path": "PDF/Click/clickfeel.pdf"
+  },
+  {
+   "key": "Click/Click Metric Modulation",
+   "title": "Click",
+   "subtitle": "Rhythmic Illusion - Metric Modulation",
+   "className": "Click",
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "click",
+    "metric-modulation",
+    "rhythmic-illusion",
+    "odd-meter",
+    "polyrhythm",
+    "three-over-four",
+    "five-over-four",
+    "compilation"
+   ],
+   "path": "PDF/Click/metricmod.pdf"
+  },
+  {
+   "key": "Click/Click Modulation Intro",
+   "title": "Click",
+   "subtitle": "Rhythmic Illusion - Metric Modulation",
+   "className": "Click",
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "click",
+    "metric-modulation",
+    "rhythmic-illusion",
+    "polyrhythm",
+    "introduction"
+   ],
+   "path": "PDF/Click/modulationintro.pdf"
+  },
+  {
    "key": "Click/Click 3-4 Modulation",
    "title": "Click",
    "subtitle": "Rhythmic Illusion - Metric Modulation (3:4)",
@@ -241,6 +293,131 @@
    "path": "PDF/Click/modulation34.pdf"
   },
   {
+   "key": "Click/Click 5-4 Modulation",
+   "title": "Click",
+   "subtitle": "Rhythmic Illusion - Metric Modulation (5:4)",
+   "className": "Click",
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "click",
+    "metric-modulation",
+    "polyrhythm",
+    "five-over-four",
+    "quintuplets",
+    "rhythmic-illusion",
+    "groove"
+   ],
+   "path": "PDF/Click/modulation54.pdf"
+  },
+  {
+   "key": "Click/Click 6-8 Superimposition",
+   "title": "Click",
+   "subtitle": "Rhythmic Illusion - Metric Modulation (6/8:4/4)",
+   "className": "Click",
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "click",
+    "metric-modulation",
+    "superimposition",
+    "six-eight",
+    "rhythmic-illusion",
+    "groove"
+   ],
+   "path": "PDF/Click/superimpose68.pdf"
+  },
+  {
+   "key": "Click/Click 7-9 Modulation",
+   "title": "Click",
+   "subtitle": "Rhythmic Illusion - Metric Modulation (7-9)",
+   "className": "Click",
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "click",
+    "metric-modulation",
+    "odd-meter",
+    "seven-eight",
+    "nine-eight",
+    "counting",
+    "rhythmic-illusion",
+    "groove"
+   ],
+   "path": "PDF/Click/modulation79.pdf"
+  },
+  {
+   "key": "Click/Click Paratriplets",
+   "title": "Click",
+   "subtitle": "Rhythmic Illusion - Metric Modulation (Paratriplets)",
+   "className": "Click",
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "click",
+    "metric-modulation",
+    "paratriplets",
+    "paradiddles",
+    "half-note-triplets",
+    "three-over-four",
+    "rhythmic-illusion"
+   ],
+   "path": "PDF/Click/paratriplets.pdf"
+  },
+  {
+   "key": "Click/Click Styles",
+   "title": "Click",
+   "subtitle": "Styles",
+   "className": "Click",
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "click",
+    "styles",
+    "shuffle",
+    "six-eight",
+    "rock",
+    "funk",
+    "tempo"
+   ],
+   "path": "PDF/Click/clickstyles.pdf"
+  },
+  {
+   "key": "Click/Movable Click",
+   "title": "Movable Click",
+   "subtitle": "",
+   "className": "Click",
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "click",
+    "movable-click",
+    "offbeat-click",
+    "funk",
+    "shuffle",
+    "rock",
+    "subdivision"
+   ],
+   "path": "PDF/Click/movableclick.pdf"
+  },
+  {
+   "key": "Click/Quarter Note Triplets",
+   "title": "Quarter Note Triplets",
+   "subtitle": "",
+   "className": "Click",
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "click",
+    "quarter-note-triplets",
+    "triplets",
+    "hemiola",
+    "three-over-two",
+    "counting"
+   ],
+   "path": "PDF/Click/qntriplets.pdf"
+  },
+  {
    "key": "Click/Train Beat",
    "title": "Train Beat",
    "subtitle": "Two Beat",
@@ -256,76 +433,6 @@
     "click"
    ],
    "path": "PDF/Click/trainbeatfull.pdf"
-  },
-  {
-   "key": "Click/Click Feel",
-   "title": "Click",
-   "subtitle": "Feel",
-   "className": "Click",
-   "pending": true
-  },
-  {
-   "key": "Click/Click Metric Modulation",
-   "title": "Click",
-   "subtitle": "Rhythmic Illusion – Metric Modulation",
-   "className": "Click",
-   "pending": true
-  },
-  {
-   "key": "Click/Click Modulation Intro",
-   "title": "Click",
-   "subtitle": "Rhythmic Illusion – Metric Modulation",
-   "className": "Click",
-   "pending": true
-  },
-  {
-   "key": "Click/Click 6-8 Superimposition",
-   "title": "Click",
-   "subtitle": "Rhythmic Illusion – Metric Modulation ( : )",
-   "className": "Click",
-   "pending": true
-  },
-  {
-   "key": "Click/Click 5-4 Modulation",
-   "title": "Click",
-   "subtitle": "Rhythmic Illusion – Metric Modulation (5:4)",
-   "className": "Click",
-   "pending": true
-  },
-  {
-   "key": "Click/Click 7-9 Modulation",
-   "title": "Click",
-   "subtitle": "Rhythmic Illusion – Metric Modulation (7-9)",
-   "className": "Click",
-   "pending": true
-  },
-  {
-   "key": "Click/Click Paratriplets",
-   "title": "Click",
-   "subtitle": "Rhythmic Illusion – Metric Modulation (Paratriplets)",
-   "className": "Click",
-   "pending": true
-  },
-  {
-   "key": "Click/Click Styles",
-   "title": "Click",
-   "subtitle": "Styles",
-   "className": "Click",
-   "pending": true
-  },
-  {
-   "key": "Click/Movable Click",
-   "title": "Movable Click",
-   "subtitle": "",
-   "className": "Click",
-   "pending": true
-  },
-  {
-   "key": "Click/Quarter Note Triplets",
-   "title": "Quarter Note Triplets",
-   "subtitle": "",
-   "className": "Click",
-   "pending": true
   },
   {
    "key": "DoubleBass/Sixteenth",
