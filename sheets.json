@@ -809,6 +809,140 @@
    "path": "PDF/Funk/upbeatgroove.pdf"
   },
   {
+   "key": "Jazz/Chapin Page 7",
+   "title": "Chapin - Page 7",
+   "subtitle": "Comping",
+   "className": "Jazz",
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "jazz",
+    "chapin",
+    "comping",
+    "swing",
+    "ride",
+    "prep-strokes"
+   ],
+   "path": "PDF/Jazz/chapin7.pdf"
+  },
+  {
+   "key": "Jazz/Chapin Page 8",
+   "title": "Chapin - Page 8",
+   "subtitle": "Solo",
+   "className": "Jazz",
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "jazz",
+    "chapin",
+    "solo",
+    "swing",
+    "ride",
+    "comping"
+   ],
+   "path": "PDF/Jazz/chapin8.pdf"
+  },
+  {
+   "key": "Jazz/Hi-Hat Comping",
+   "title": "Hi-Hat Comping",
+   "subtitle": "",
+   "className": "Jazz",
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "jazz",
+    "comping",
+    "hi-hat",
+    "left-foot",
+    "independence",
+    "swing"
+   ],
+   "path": "PDF/Jazz/hihatcomping.pdf"
+  },
+  {
+   "key": "Jazz/Quarter Note Triplet Accents",
+   "title": "Jazz Accents",
+   "subtitle": "Quarter Note Triplets",
+   "className": "Jazz",
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "jazz",
+    "accents",
+    "quarter-note-triplets",
+    "polyrhythm",
+    "swing"
+   ],
+   "path": "PDF/Jazz/qntaccents.pdf"
+  },
+  {
+   "key": "Jazz/Upbeat Accents",
+   "title": "Jazz Accents",
+   "subtitle": "Upbeats",
+   "className": "Jazz",
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "jazz",
+    "accents",
+    "upbeats",
+    "comping",
+    "swing",
+    "prep-strokes"
+   ],
+   "path": "PDF/Jazz/upbeataccents.pdf"
+  },
+  {
+   "key": "Jazz/Comping",
+   "title": "Jazz Comping",
+   "subtitle": "",
+   "className": "Jazz",
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "jazz",
+    "comping",
+    "swing",
+    "snare",
+    "reading"
+   ],
+   "path": "PDF/Jazz/comping.pdf"
+  },
+  {
+   "key": "Jazz/Quarter Note Triplets",
+   "title": "Jazz Comping",
+   "subtitle": "Quarter Note Triplets",
+   "className": "Jazz",
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "jazz",
+    "comping",
+    "quarter-note-triplets",
+    "swing",
+    "snare",
+    "reading"
+   ],
+   "path": "PDF/Jazz/compingqnt.pdf"
+  },
+  {
+   "key": "Jazz/Triplets",
+   "title": "Jazz Comping",
+   "subtitle": "Triplets",
+   "className": "Jazz",
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "jazz",
+    "comping",
+    "triplets",
+    "swing",
+    "snare",
+    "reading"
+   ],
+   "path": "PDF/Jazz/compingtriplets.pdf"
+  },
+  {
    "key": "Jazz/JazzCompingIn5ThreePage",
    "title": "Jazz Comping in 5",
    "subtitle": "3-Page Version",
@@ -843,6 +977,23 @@
    "path": "PDF/Jazz/jc5.pdf"
   },
   {
+   "key": "Jazz/Warmups",
+   "title": "Jazz Warmups",
+   "subtitle": "",
+   "className": "Jazz",
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "jazz",
+    "warmups",
+    "ride-cymbal",
+    "swing",
+    "comping",
+    "chapin"
+   ],
+   "path": "PDF/Jazz/jazzwarmups.pdf"
+  },
+  {
    "key": "Jazz/WarmupsP1",
    "title": "Jazz Warmups",
    "subtitle": "",
@@ -861,107 +1012,93 @@
    "path": "PDF/Jazz/warmupsp1.pdf"
   },
   {
-   "key": "Jazz/34comping",
-   "title": "34comping",
-   "subtitle": "",
-   "className": "Jazz",
-   "pending": true
-  },
-  {
-   "key": "Jazz/Chapin Page 7",
-   "title": "Chapin - Page 7",
-   "subtitle": "Comping",
-   "className": "Jazz",
-   "pending": true
-  },
-  {
-   "key": "Jazz/Chapin Page 8",
-   "title": "Chapin - Page 8",
-   "subtitle": "Solo",
-   "className": "Jazz",
-   "pending": true
-  },
-  {
-   "key": "Jazz/Hi-Hat Comping",
-   "title": "Hi-Hat Comping",
-   "subtitle": "",
-   "className": "Jazz",
-   "pending": true
-  },
-  {
-   "key": "Jazz/Quarter Note Triplet Accents",
-   "title": "Jazz Accents",
-   "subtitle": "Quarter Note Triplets",
-   "className": "Jazz",
-   "pending": true
-  },
-  {
-   "key": "Jazz/Upbeat Accents",
-   "title": "Jazz Accents",
-   "subtitle": "Upbeats",
-   "className": "Jazz",
-   "pending": true
-  },
-  {
-   "key": "Jazz/Comping",
-   "title": "Jazz Comping",
-   "subtitle": "",
-   "className": "Jazz",
-   "pending": true
-  },
-  {
-   "key": "Jazz/Quarter Note Triplets",
-   "title": "Jazz Comping",
-   "subtitle": "Quarter Note Triplets",
-   "className": "Jazz",
-   "pending": true
-  },
-  {
-   "key": "Jazz/Triplets",
-   "title": "Jazz Comping",
-   "subtitle": "Triplets",
-   "className": "Jazz",
-   "pending": true
-  },
-  {
-   "key": "Jazz/Warmups",
-   "title": "Jazz Warmups",
-   "subtitle": "",
-   "className": "Jazz",
-   "pending": true
-  },
-  {
    "key": "Jazz/Warmup Triplets",
    "title": "Jazz Warmups",
    "subtitle": "Triplets",
    "className": "Jazz",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "jazz",
+    "warmups",
+    "triplets",
+    "comping",
+    "swing"
+   ],
+   "path": "PDF/Jazz/warmuptriplets.pdf"
   },
   {
    "key": "Jazz/Triplet Feel",
    "title": "Reading Triplet Feel",
    "subtitle": "",
    "className": "Jazz",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "jazz",
+    "swing",
+    "triplet-feel",
+    "reading",
+    "written-vs-played"
+   ],
+   "path": "PDF/Jazz/tripletfeel.pdf"
   },
   {
    "key": "Jazz/Second Line",
    "title": "Second-Line",
    "subtitle": "New Orleans",
    "className": "Jazz",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "jazz",
+    "second-line",
+    "new-orleans",
+    "john-riley",
+    "ruffs",
+    "flams",
+    "rolls"
+   ],
+   "path": "PDF/Jazz/secondline.pdf"
   },
   {
    "key": "Jazz/Syncopation Bass Snare Comping",
    "title": "Syncopation",
    "subtitle": "Bass/Snare Comping",
    "className": "Jazz",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "jazz",
+    "syncopation",
+    "ted-reed",
+    "alan-dawson",
+    "comping",
+    "bass-drum"
+   ],
+   "path": "PDF/Jazz/syncbasssnare.pdf"
   },
   {
    "key": "Jazz/Syncopation",
    "title": "Syncopation",
    "subtitle": "Snare Comping",
+   "className": "Jazz",
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "jazz",
+    "syncopation",
+    "ted-reed",
+    "comping",
+    "reading",
+    "swing"
+   ],
+   "path": "PDF/Jazz/syncopation.pdf"
+  },
+  {
+   "key": "Jazz/34comping",
+   "title": "34comping",
+   "subtitle": "",
    "className": "Jazz",
    "pending": true
   },
