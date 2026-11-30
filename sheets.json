@@ -966,6 +966,25 @@
    "pending": true
   },
   {
+   "key": "Latin/Afro Cuban",
+   "title": "Afro-Cuban 6/8",
+   "subtitle": "",
+   "className": "Latin",
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "latin",
+    "afro-cuban",
+    "6-8",
+    "12-8",
+    "bell-patterns",
+    "nanigo",
+    "bembe",
+    "double-paradiddle"
+   ],
+   "path": "PDF/Latin/afrocuban.pdf"
+  },
+  {
    "key": "Latin/Bossa Nova",
    "title": "Bossa Nova",
    "subtitle": "Brazilian – \"New Trend\"",
@@ -981,6 +1000,91 @@
     "latin"
    ],
    "path": "PDF/Latin/bossa.pdf"
+  },
+  {
+   "key": "Latin/Calypso",
+   "title": "Calypso",
+   "subtitle": "Caribbean",
+   "className": "Latin",
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "latin",
+    "calypso",
+    "caribbean",
+    "hi-hat",
+    "ruffs",
+    "rolls"
+   ],
+   "path": "PDF/Latin/calypso.pdf"
+  },
+  {
+   "key": "Latin/Clave",
+   "title": "Clave",
+   "subtitle": "",
+   "className": "Latin",
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "latin",
+    "clave",
+    "son",
+    "rumba",
+    "cascara",
+    "tumbao"
+   ],
+   "path": "PDF/Latin/clave.pdf"
+  },
+  {
+   "key": "Latin/CuBop",
+   "title": "Cu-Bop",
+   "subtitle": "Latin Jazz",
+   "className": "Latin",
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "latin",
+    "latin-jazz",
+    "cu-bop",
+    "cascara",
+    "toms"
+   ],
+   "path": "PDF/Latin/cubop.pdf"
+  },
+  {
+   "key": "Latin/Gahu",
+   "title": "Gahu",
+   "subtitle": "West African – Ewe people of Ghana",
+   "className": "Latin",
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "latin",
+    "west-african",
+    "gahu",
+    "ewe",
+    "ghana",
+    "gankogui",
+    "bell-patterns"
+   ],
+   "path": "PDF/Latin/gahu.pdf"
+  },
+  {
+   "key": "Latin/Guaguanco",
+   "title": "Guaguanco",
+   "subtitle": "",
+   "className": "Latin",
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "latin",
+    "guaguanco",
+    "rumba",
+    "conga-melody",
+    "cascara",
+    "bombo"
+   ],
+   "path": "PDF/Latin/guaguanco.pdf"
   },
   {
    "key": "Latin/RumbaClave8thsAnd16ths",
@@ -1031,102 +1135,157 @@
    "path": "PDF/Latin/lc3.pdf"
   },
   {
-   "key": "Latin/Afro Cuban",
-   "title": "Afro-Cuban",
-   "subtitle": "",
-   "className": "Latin",
-   "pending": true
-  },
-  {
-   "key": "Latin/Calypso",
-   "title": "Calypso",
-   "subtitle": "Caribbean",
-   "className": "Latin",
-   "pending": true
-  },
-  {
-   "key": "Latin/Clave",
-   "title": "Clave",
-   "subtitle": "",
-   "className": "Latin",
-   "pending": true
-  },
-  {
-   "key": "Latin/CuBop",
-   "title": "Cu-Bop",
-   "subtitle": "Latin Jazz",
-   "className": "Latin",
-   "pending": true
-  },
-  {
-   "key": "Latin/Gahu",
-   "title": "Gahu",
-   "subtitle": "West African – Ewe people of Ghana · Recreational Dance – “Highlife”",
-   "className": "Latin",
-   "pending": true
-  },
-  {
-   "key": "Latin/Guaguanco",
-   "title": "Guaguanco",
-   "subtitle": "",
-   "className": "Latin",
-   "pending": true
-  },
-  {
    "key": "Latin/Latin Rock",
    "title": "Latin Rock",
    "subtitle": "",
    "className": "Latin",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "latin",
+    "latin-rock",
+    "bongo-beat",
+    "cascara",
+    "samba",
+    "guiro",
+    "toms"
+   ],
+   "path": "PDF/Latin/latinrock.pdf"
   },
   {
    "key": "Latin/Mozambique",
    "title": "Mozambique",
    "subtitle": "",
    "className": "Latin",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "latin",
+    "mozambique",
+    "mambo",
+    "salsa",
+    "bell-pattern",
+    "fills",
+    "steve-gadd"
+   ],
+   "path": "PDF/Latin/mozambique.pdf"
   },
   {
    "key": "Latin/Reggae",
    "title": "Reggae",
    "subtitle": "Jamaican",
    "className": "Latin",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "latin",
+    "reggae",
+    "one-drop",
+    "jamaican",
+    "hi-hat",
+    "triplets"
+   ],
+   "path": "PDF/Latin/reggae.pdf"
   },
   {
    "key": "Latin/Rumba",
    "title": "Rumba",
    "subtitle": "",
    "className": "Latin",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "latin",
+    "rumba",
+    "foot-patterns",
+    "3-over-4",
+    "bossa"
+   ],
+   "path": "PDF/Latin/rumba.pdf"
   },
   {
    "key": "Latin/Samba",
    "title": "Samba",
    "subtitle": "Brazilian – Fast",
    "className": "Latin",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "latin",
+    "samba",
+    "brazilian",
+    "partido-alto",
+    "john-riley",
+    "comping"
+   ],
+   "path": "PDF/Latin/samba.pdf"
   },
   {
    "key": "Latin/Simple Songo",
    "title": "Simple Songo",
    "subtitle": "",
    "className": "Latin",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "latin",
+    "songo",
+    "simple-songo",
+    "tumbao",
+    "cascara",
+    "four-on-the-floor"
+   ],
+   "path": "PDF/Latin/simplesongo.pdf"
   },
   {
    "key": "Latin/Songo",
    "title": "Songo",
    "subtitle": "",
    "className": "Latin",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "latin",
+    "songo",
+    "changuito",
+    "linear",
+    "ghost-notes",
+    "cascara"
+   ],
+   "path": "PDF/Latin/songo.pdf"
+  },
+  {
+   "key": "Latin/SongoTruncated",
+   "title": "Songo",
+   "subtitle": "",
+   "className": "Latin",
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "latin",
+    "songo",
+    "changuito",
+    "linear",
+    "ghost-notes"
+   ],
+   "path": "PDF/Latin/songotruncated.pdf"
   },
   {
    "key": "Latin/Yanvalou",
    "title": "Yanvalou",
    "subtitle": "Afro-Haitian",
    "className": "Latin",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-30",
+   "tags": [
+    "latin",
+    "yanvalou",
+    "afro-haitian",
+    "6-8",
+    "bell-pattern",
+    "cross-stick"
+   ],
+   "path": "PDF/Latin/yanvalou.pdf"
   },
   {
    "key": "Reading/BasicRockBeats16ths",
