@@ -2286,6 +2286,24 @@
    "path": "PDF/Technique/flams.pdf"
   },
   {
+   "key": "Technique/Paradiddle-Diddles",
+   "title": "Paradiddle-Diddles",
+   "subtitle": "",
+   "className": "Technique",
+   "version": "1.0",
+   "updated": "2026-11-29",
+   "tags": [
+    "paradiddle-diddle",
+    "rudiments",
+    "down-strokes",
+    "doubles",
+    "fills",
+    "grooves",
+    "technique"
+   ],
+   "path": "PDF/Technique/paradiddlediddles.pdf"
+  },
+  {
    "key": "Technique/SwissArmyTriplets",
    "title": "Swiss Army Triplets",
    "subtitle": "Swisslets",
@@ -2300,13 +2318,6 @@
     "technique"
    ],
    "path": "PDF/Technique/swissarmytriplets.pdf"
-  },
-  {
-   "key": "Technique/Paradiddle-Diddles",
-   "title": "Paradiddle-Diddles",
-   "subtitle": "",
-   "className": "Technique",
-   "pending": true
   },
   {
    "key": "Technique/PrepStrokes",
