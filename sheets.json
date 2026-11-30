@@ -195,7 +195,17 @@
    "title": "Triplets Per Drum",
    "subtitle": "",
    "className": "Chop Shop",
-   "pending": true
+   "version": "1.0",
+   "updated": "2026-11-29",
+   "tags": [
+    "triplets",
+    "fills",
+    "toms",
+    "melody",
+    "orchestration",
+    "chop-shop"
+   ],
+   "path": "PDF/ChopShop/tpd.pdf"
   },
   {
    "key": "Click/Bo Diddley",
