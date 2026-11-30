@@ -2069,6 +2069,24 @@
    "path": "PDF/Technique/4strokeruffs.pdf"
   },
   {
+   "key": "Technique/6 Stroke Rolls",
+   "title": "6-Stroke Rolls",
+   "subtitle": "",
+   "className": "Technique",
+   "version": "1.0",
+   "updated": "2026-11-29",
+   "tags": [
+    "six-stroke-roll",
+    "rolls",
+    "accents",
+    "triplets",
+    "three-over-four",
+    "orchestration",
+    "technique"
+   ],
+   "path": "PDF/Technique/6strokerolls.pdf"
+  },
+  {
    "key": "Technique/ApplyingPrepStrokes",
    "title": "Applying Prep Strokes",
    "subtitle": "",
@@ -2282,13 +2300,6 @@
     "technique"
    ],
    "path": "PDF/Technique/swissarmytriplets.pdf"
-  },
-  {
-   "key": "Technique/6 Stroke Rolls",
-   "title": "6-Stroke Rolls",
-   "subtitle": "",
-   "className": "Technique",
-   "pending": true
   },
   {
    "key": "Technique/Paradiddle-Diddles",
