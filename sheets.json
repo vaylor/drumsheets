@@ -344,7 +344,7 @@
     "groove"
    ],
    "path": "PDF/Click/superimpose68.pdf",
-   "notes": "- Example files:\n  - page 1: `superimpose6801a.ly` [a] (was `superimpose 6-8 6only`), `superimpose6801b.ly` [b] (`counting 01`), `superimpose6801c.ly` [c] (`counting 6s`)\n  - page 2: `superimpose6802.ly` ④ (`full`), `superimpose6802a.ly`, `superimpose6802b.ly` variations [a] [b] (`var1`, `var2`)\n- **Unused:** `superimpose6801x.ly` (was `superimpose 6-8 counting.ly`): [b] with the full 6/8 count under the bass drum, no mark. It isn't in the 2016 PDF; kept migrated as an alternate. The PNGs `counting 02`–`04` (no `.ly` sources) are only in the backup.\n- The subtitle's time signatures are stacked as in the original, with a small `\\tsig{6}{8}` macro (bold 10pt digits touching, in an `\\offinterlineskip` `\\halign` box centred on the line with `\\vcenter`). The README subtitle writes them as 6/8:4/4.\n- The text refers to ②, ③ and ④: the modulation sheets share one numbering (② Click 3-4 Modulation, ③ Click 5-4 Modulation; this sheet's groove is ④). The bold digits in the counting lines (\"**1** 3**4** 6**1**…\", \"**1**23 456 **2**23…\") follow the original.\n- The Word file, its PNGs and the original `.ly` files are in `_backup_20261130/`, with the archived 2016 PDF (`C:\\lilypond\\_archive\\drum sheets old\\CLICK`). The `.ly` files match the 2013 and 2016 archive copies; the `.docx` matches the 2016 one. The Word file also held a hidden copy of ② from the 3:4 sheet; it did not print and was not carried over.\n- Tempos stay in the scores (④ and variation [a], `\\tempo 4=115 - 130`); no paragraph mentions them.\n- ④ and the variations fill the line (`ragged-right`/`ragged-last` off), as in the original.\n- Layout: paragraph spacing 1em; page break before \"Make sure to step quarter notes\", as in the original. The two notes beside [a] use `\\sidetext` and may run slightly into the right margin, as in the original.\n- Boxed letters start their own lines, so they sit at the left edge (`\\hspace #0.2`).\n- Every file forbids automatic line breaks (`NonMusicalPaperColumn.line-break-permission = ##f`), as in the other Word conversions."
+   "notes": "- Example files:\n  - page 1: `superimpose6801a.ly` [a] (was `superimpose 6-8 6only`), `superimpose6801b.ly` [b] (`counting 01`), `superimpose6801c.ly` [c] (`counting 6s`)\n  - page 2: `superimpose6802.ly` ④ (`full`), `superimpose6802a.ly`, `superimpose6802b.ly` variations [a] [b] (`var1`, `var2`)\n- **Unused:** `superimpose6801x.ly` (was `superimpose 6-8 counting.ly`): [b] with the full 6/8 count under the bass drum, no mark. It isn't in the 2016 PDF; kept migrated as an alternate. The PNGs `counting 02`–`04` (no `.ly` sources) are only in the backup.\n- The subtitle's time signatures are stacked as in the original, with the template's `\\timesig` (Bravura); the time signatures in the paragraphs use it too. The README subtitle writes them as 6/8:4/4.\n- The text refers to ②, ③ and ④: the modulation sheets share one numbering (② Click 3-4 Modulation, ③ Click 5-4 Modulation; this sheet's groove is ④). The bold digits in the counting lines (\"**1** 3**4** 6**1**…\", \"**1**23 456 **2**23…\") follow the original.\n- The Word file, its PNGs and the original `.ly` files are in `_backup_20261130/`, with the archived 2016 PDF (`C:\\lilypond\\_archive\\drum sheets old\\CLICK`). The `.ly` files match the 2013 and 2016 archive copies; the `.docx` matches the 2016 one. The Word file also held a hidden copy of ② from the 3:4 sheet; it did not print and was not carried over.\n- Tempos stay in the scores (④ and variation [a], `\\tempo 4=115 - 130`); no paragraph mentions them.\n- ④ and the variations fill the line (`ragged-right`/`ragged-last` off), as in the original.\n- Layout: paragraph spacing 1em; page break before \"Make sure to step quarter notes\", as in the original. The two notes beside [a] use `\\sidetext` and may run slightly into the right margin, as in the original.\n- Boxed letters start their own lines, so they sit at the left edge (`\\hspace #0.2`).\n- Every file forbids automatic line breaks (`NonMusicalPaperColumn.line-break-permission = ##f`), as in the other Word conversions.\n- Builds with LuaLaTeX (`render.ps1`) for the Bravura time signatures (template `\\timesig`); Bravura must be installed. `\\usepackage[OT1]{fontenc}` keeps the Times text fonts, so keep the source ASCII (write `'`, `` ` `` and `--`, not typed curly quotes or dashes)."
   },
   {
    "key": "Click/Click 7-9 Modulation",
@@ -390,8 +390,8 @@
    "title": "Click",
    "subtitle": "Styles",
    "className": "Click",
-   "version": "1.1",
-   "updated": "2026-12-01",
+   "version": "1.2",
+   "updated": "2026-12-02",
    "tags": [
     "click",
     "styles",
@@ -402,7 +402,7 @@
     "tempo"
    ],
    "path": "PDF/Click/clickstyles.pdf",
-   "notes": "- Example files: `clickstyles01.ly`–`clickstyles04.ly` (① – ④), all used.\n- The stacked time signatures (the \"Slow 6/8\" heading and \"2/4 : 6/8   4/4 : 12/8\" in the side note) were small images (`timesig *.png`) in the Word file. They are drawn with `\\tsig` / `\\tsigs` (bold digits touching, in an `\\offinterlineskip` `\\halign` box centred on the line with `\\vcenter`), as in Click 6-8 Superimposition. The PNGs are only in the backup.\n- Tempos stay in the scores (`\\tempo 4=112`, `4.=54`, `4=180`, `4=104`); no paragraph mentions them.\n- The old `proportionalNotationDuration` spacing was removed, so the examples are a little narrower than in 2016.\n- The Word file, its PNGs and the original `.ly` files are in `_backup_20261130/`, with the archived 2016 PDF (`C:\\lilypond\\_archive\\drum sheets old\\CLICK`). They match the 2016 archive copies.\n- Layout: headings over each example with the notes beside it (`\\sidetext`), paragraph spacing 2em to spread the four styles over the page as in the original; one page, no page number in the footer.\n- Every file forbids automatic line breaks (`NonMusicalPaperColumn.line-break-permission = ##f`), as in the other Word conversions."
+   "notes": "- Example files: `clickstyles01.ly`–`clickstyles04.ly` (① – ④), all used.\n- The stacked time signatures (the \"Slow 6/8\" heading and \"2/4 : 6/8   4/4 : 12/8\" in the side note) were small images (`timesig *.png`) in the Word file. They are drawn with the template's `\\timesig` (Bravura). The PNGs are only in the backup.\n- Tempos stay in the scores (`\\tempo 4=112`, `4.=54`, `4=180`, `4=104`); no paragraph mentions them.\n- The old `proportionalNotationDuration` spacing was removed, so the examples are a little narrower than in 2016.\n- The Word file, its PNGs and the original `.ly` files are in `_backup_20261130/`, with the archived 2016 PDF (`C:\\lilypond\\_archive\\drum sheets old\\CLICK`). They match the 2016 archive copies.\n- Layout: headings over each example with the notes beside it (`\\sidetext`), paragraph spacing 2em to spread the four styles over the page as in the original; one page, no page number in the footer.\n- Every file forbids automatic line breaks (`NonMusicalPaperColumn.line-break-permission = ##f`), as in the other Word conversions.\n- Builds with LuaLaTeX (`render.ps1`) for the Bravura time signatures (template `\\timesig`); Bravura must be installed. `\\usepackage[OT1]{fontenc}` keeps the Times text fonts, so keep the source ASCII (write `'`, `` ` `` and `--`, not typed curly quotes or dashes)."
   },
   {
    "key": "Click/Movable Click",
@@ -1184,7 +1184,7 @@
     "double-paradiddle"
    ],
    "path": "PDF/Latin/afrocuban.pdf",
-   "notes": "- Example files: `afrocuban1.ly`–`afrocuban3.ly`, `4a`, `4b`, `5`–`9`; `quarter.ly` is the tempo note for `\\qtempo` (copied from Click/Bo Diddley).\n- The Word file (same as the 2016 copies in `C:\\lilypond\\_archive\\drum sheets old\\LATIN` and `DRUM SHEETS COPYRIGHTED\\LATIN`), its PNGs (including the unused `afrocuban4.png` and `afrocuban6-nanigo.png`), the original `.ly` files and the archived 2016 PDF are in `_backup_20261130/`.\n- Title: the Word header showed a stacked 6/8 after \"Afro-Cuban\"; it is set with a `\\titletsig{6}{8}` macro that stacks the digits as boxes with `\\offinterlineskip`, so the 6 sits directly on the 8 (a tabular always leaves a gap). README title spells it \"Afro-Cuban 6/8\".\n- Tempo (♩ = 120–155) is named in the intro paragraph (\"Tempo for these grooves should be…\"), so per the tempo rule it is `\\qtempo{120}{155}` in the text, not an in-score mark.\n- **Typo fixed:** \"Cross-stick at 3 'o clock position\" → \"3 o'clock\".\n- ④[a] is raised 19pt (`\\raisebox{19pt}`) so its staff lines up with ④[b], whose stems and tuplet below the staff make its image taller.\n- `afrocuban8.ly` had a mislabelled layout comment that `clean_examples.py` could not parse; it was rewritten by hand in the same template shape as the others (notes unchanged). The other files went through the script; ④[b] starts its own staff, so its box sits at the left edge.\n- Side notes are centered on the staff's middle line (raises measured with `sidealign.py`).\n- Every file forbids automatic line breaks (`NonMusicalPaperColumn.line-break-permission = ##f`)."
+   "notes": "- Example files: `afrocuban1.ly`–`afrocuban3.ly`, `4a`, `4b`, `5`–`9`; `quarter.ly` is the tempo note for `\\qtempo` (copied from Click/Bo Diddley).\n- The Word file (same as the 2016 copies in `C:\\lilypond\\_archive\\drum sheets old\\LATIN` and `DRUM SHEETS COPYRIGHTED\\LATIN`), its PNGs (including the unused `afrocuban4.png` and `afrocuban6-nanigo.png`), the original `.ly` files and the archived 2016 PDF are in `_backup_20261130/`.\n- Title: the Word header showed a stacked 6/8 after \"Afro-Cuban\"; it is the template's `\\timesig{6}{8}` (Bravura) at 16pt, the old stack height, raised 6pt so it sits on the baseline. The time signatures in the text use `\\timesig` too. README title spells it \"Afro-Cuban 6/8\".\n- Tempo (♩ = 120–155) is named in the intro paragraph (\"Tempo for these grooves should be…\"), so per the tempo rule it is `\\qtempo{120}{155}` in the text, not an in-score mark.\n- **Typo fixed:** \"Cross-stick at 3 'o clock position\" → \"3 o'clock\".\n- ④[a] is raised 19pt (`\\raisebox{19pt}`) so its staff lines up with ④[b], whose stems and tuplet below the staff make its image taller.\n- `afrocuban8.ly` had a mislabelled layout comment that `clean_examples.py` could not parse; it was rewritten by hand in the same template shape as the others (notes unchanged). The other files went through the script; ④[b] starts its own staff, so its box sits at the left edge.\n- Side notes are centered on the staff's middle line (raises measured with `sidealign.py`).\n- Every file forbids automatic line breaks (`NonMusicalPaperColumn.line-break-permission = ##f`).\n- Builds with LuaLaTeX (`render.ps1`) for the Bravura time signatures (template `\\timesig`); Bravura must be installed. `\\usepackage[OT1]{fontenc}` keeps the Times text fonts, so keep the source ASCII (write `'`, `` ` `` and `--`, not typed curly quotes or dashes)."
   },
   {
    "key": "Latin/Bossa Nova",
@@ -1434,7 +1434,7 @@
     "comping"
    ],
    "path": "PDF/Latin/samba.pdf",
-   "notes": "- Example files: `samba01.ly`–`samba11.ly` (the originals were `samba1.ly`…`samba11.ly`; one-digit names got a leading zero).\n- `samba-cuttime.ly` is the cut-time sign in ②'s side note (`\\cuttime` lowers it 6.3pt so its centre matches the `\\tsig` stack and the capitals); the 2/4 and 4/4 there use the `\\tsig` box stack (digits touch).\n- The Word file (same as the 2016 copy in `C:\\lilypond\\_archive\\drum sheets old\\LATIN`), its PNGs, the original `.ly` files and the archived 2016 PDF are in `_backup_20261130/`.\n- Tempo (♩ = 100–135) is an in-score `\\tempo` in ①.\n- Comping ideas ⑧–⑪ have a fixed `line-width = 3.4\\in` so the two grid rows line up.\n- Side notes are centered on the staff's middle line (raises measured with `sidealign.py`).\n- Every file forbids automatic line breaks (`NonMusicalPaperColumn.line-break-permission = ##f`)."
+   "notes": "- Example files: `samba01.ly`–`samba11.ly` (the originals were `samba1.ly`…`samba11.ly`; one-digit names got a leading zero).\n- ②'s side note uses the template's `\\timesig{2}{4}`, `\\timesig{4}{4}` and `\\timesigCut` (Bravura). `samba-cuttime.ly`, the old inline cut-time sign, is unused since 2026-12-02 and kept.\n- The Word file (same as the 2016 copy in `C:\\lilypond\\_archive\\drum sheets old\\LATIN`), its PNGs, the original `.ly` files and the archived 2016 PDF are in `_backup_20261130/`.\n- Tempo (♩ = 100–135) is an in-score `\\tempo` in ①.\n- Comping ideas ⑧–⑪ have a fixed `line-width = 3.4\\in` so the two grid rows line up.\n- Side notes are centered on the staff's middle line (raises measured with `sidealign.py`).\n- Every file forbids automatic line breaks (`NonMusicalPaperColumn.line-break-permission = ##f`).\n- Builds with LuaLaTeX (`render.ps1`) for the Bravura time signatures (template `\\timesig`); Bravura must be installed. `\\usepackage[OT1]{fontenc}` keeps the Times text fonts, so keep the source ASCII (write `'`, `` ` `` and `--`, not typed curly quotes or dashes)."
   },
   {
    "key": "Latin/Simple Songo",
@@ -1452,7 +1452,7 @@
     "four-on-the-floor"
    ],
    "path": "PDF/Latin/simplesongo.pdf",
-   "notes": "- Example files: `simplesongo01a.ly`, `simplesongo01b.ly`, `simplesongo02.ly`–`simplesongo12.ly`, `bellpattern01.ly`, `bellpattern02.ly`.\n- Renamed to match the marks: the original `simplesongo01b.ly` holds ① [a] and is now `simplesongo01a.ly`; the original `simplesongo01.ly` holds [b] and is now `simplesongo01b.ly`.\n- The bell patterns are one-line staves with a small local table (`belldrums`, the triangle on the line); the 2.16 `#t` table entry no longer works in 2.24, so they were rewritten in the template shape.\n- The Word file, its PNGs (including the older `simplesongo1.png`–`simplesongo9.png` images and `timesig68.png`, none with their own `.ly`), the original `.ly` files and the archived 2016 PDF are in `_backup_20261130/`.\n- The 6/8 after \"Afro-Cuban\" uses the `\\tsig` box stack (digits touch).\n- Tempo (♩ = 120–140) is an in-score `\\tempo` in ①.\n- Fixed widths: ①–⑥ 3.3in, ⑦–⑫ 3.6in, bell patterns 3.4in, so the columns line up.\n- Page 1 uses `\\parskip` 0.6em to keep the original two pages; ④–⑥ sit in one `\\parbox` with a LaTeX brace centered on ⑤'s middle line.\n- Side notes are centered on the staff's middle line (raises measured with `sidealign.py`; for the bell patterns, on the single line).\n- Every file forbids automatic line breaks (`NonMusicalPaperColumn.line-break-permission = ##f`)."
+   "notes": "- Example files: `simplesongo01a.ly`, `simplesongo01b.ly`, `simplesongo02.ly`–`simplesongo12.ly`, `bellpattern01.ly`, `bellpattern02.ly`.\n- Renamed to match the marks: the original `simplesongo01b.ly` holds ① [a] and is now `simplesongo01a.ly`; the original `simplesongo01.ly` holds [b] and is now `simplesongo01b.ly`.\n- The bell patterns are one-line staves with a small local table (`belldrums`, the triangle on the line); the 2.16 `#t` table entry no longer works in 2.24, so they were rewritten in the template shape.\n- The Word file, its PNGs (including the older `simplesongo1.png`–`simplesongo9.png` images and `timesig68.png`, none with their own `.ly`), the original `.ly` files and the archived 2016 PDF are in `_backup_20261130/`.\n- The 6/8 after \"Afro-Cuban\" uses the template's `\\timesig` (Bravura).\n- Tempo (♩ = 120–140) is an in-score `\\tempo` in ①.\n- Fixed widths: ①–⑥ 3.3in, ⑦–⑫ 3.6in, bell patterns 3.4in, so the columns line up.\n- Page 1 uses `\\parskip` 0.6em to keep the original two pages; ④–⑥ sit in one `\\parbox` with a LaTeX brace centered on ⑤'s middle line.\n- Side notes are centered on the staff's middle line (raises measured with `sidealign.py`; for the bell patterns, on the single line).\n- Every file forbids automatic line breaks (`NonMusicalPaperColumn.line-break-permission = ##f`).\n- Builds with LuaLaTeX (`render.ps1`) for the Bravura time signatures (template `\\timesig`); Bravura must be installed. `\\usepackage[OT1]{fontenc}` keeps the Times text fonts, so keep the source ASCII (write `'`, `` ` `` and `--`, not typed curly quotes or dashes)."
   },
   {
    "key": "Latin/Songo",
@@ -1644,7 +1644,7 @@
     "reading"
    ],
    "path": "PDF/Reading/beelzebub.pdf",
-   "notes": "- Example files: `beelzebub1.ly`, `beelzebub2ab.ly`, `beelzebub2c.ly`, `beelzebub3ab.ly`, `beelzebub3cd.ly`, `beelzebub4.ly`, `beelzebub5a.ly`, `beelzebub5b.ly`."
+   "notes": "- Example files: `beelzebub1.ly`, `beelzebub2ab.ly`, `beelzebub2c.ly`, `beelzebub3ab.ly`, `beelzebub3cd.ly`, `beelzebub4.ly`, `beelzebub5a.ly`, `beelzebub5b.ly`.\n- Builds with LuaLaTeX (`render.ps1`) for the Bravura time signatures (template `\\timesig`); Bravura must be installed. `\\usepackage[OT1]{fontenc}` keeps the Times text fonts, so keep the source ASCII (write `'`, `` ` `` and `--`, not typed curly quotes or dashes)."
   },
   {
    "key": "Reading/BoDiddley",
@@ -1662,7 +1662,7 @@
     "reading"
    ],
    "path": "PDF/Reading/bodiddley.pdf",
-   "notes": "- Example files: `bodiddly01.ly`, `bodiddly02.ly`, `bodiddly03.ly`, `bodiddly04.ly`, `bodiddly05.ly`, `bodiddly05bc.ly`, `bodiddly06.ly`, `bodiddly06bc.ly`, `bodiddly07a.ly`, `bodiddly07b.ly`, `bodiddly07c.ly`, `bodiddly08a.ly`, `bodiddly08b.ly`, `bodiddly09a.ly`, `bodiddly09b.ly`.\n- The one-page version of this sheet is `Click/Bo Diddley`; this extended version adds variations of sections 5 and 6 and the fills on page 3. Both are kept on purpose.\n- Example file names keep the original `bodiddly` spelling, as in the Click sheet."
+   "notes": "- Example files: `bodiddly01.ly`, `bodiddly02.ly`, `bodiddly03.ly`, `bodiddly04.ly`, `bodiddly05.ly`, `bodiddly05bc.ly`, `bodiddly06.ly`, `bodiddly06bc.ly`, `bodiddly07a.ly`, `bodiddly07b.ly`, `bodiddly07c.ly`, `bodiddly08a.ly`, `bodiddly08b.ly`, `bodiddly09a.ly`, `bodiddly09b.ly`.\n- The one-page version of this sheet is `Click/Bo Diddley`; this extended version adds variations of sections 5 and 6 and the fills on page 3. Both are kept on purpose.\n- Example file names keep the original `bodiddly` spelling, as in the Click sheet.\n- Builds with LuaLaTeX (`render.ps1`) for the Bravura time signatures (template `\\timesig`); Bravura must be installed. `\\usepackage[OT1]{fontenc}` keeps the Times text fonts, so keep the source ASCII (write `'`, `` ` `` and `--`, not typed curly quotes or dashes)."
   },
   {
    "key": "Reading/DrumSetReading1a",
@@ -2916,15 +2916,15 @@
     "technique"
    ],
    "path": "PDF/Technique/flamaccents.pdf",
-   "notes": "- The inline time signatures in the text are PNGs in `img/` (the 46×75 px set the published PDF used), rendered from `timesig*.ly`. Those five files got an invisible `s32` so LilyPond 2.24 still engraves them; they are not \\lilypondfile examples.\n- `img-13/` holds a smaller unused set of the same images; kept."
+   "notes": "- The time signatures in the text use the template's `\\timesig` (Bravura) since 2026-12-02. They used to be PNGs in `img/` (46×75 px, rendered from `timesig*.ly`, which got an invisible `s32` for 2.24); those files are unused and kept.\n- `img-13/` holds a smaller unused set of the same images; kept.\n- Builds with LuaLaTeX (`render.ps1`) for the Bravura time signatures (template `\\timesig`); Bravura must be installed. `\\usepackage[OT1]{fontenc}` keeps the Times text fonts, so keep the source ASCII (write `'`, `` ` `` and `--`, not typed curly quotes or dashes)."
   },
   {
    "key": "Technique/FlamDrags",
    "title": "Flam Drags",
    "subtitle": "",
    "className": "Technique",
-   "version": "1.0",
-   "updated": "2026-11-28",
+   "version": "1.1",
+   "updated": "2026-12-02",
    "tags": [
     "flam-drags",
     "flam-accents",
@@ -2934,7 +2934,7 @@
     "technique"
    ],
    "path": "PDF/Technique/flamdrags.pdf",
-   "notes": "- Three examples were at 2.16 and one at 2.18 before the migration."
+   "notes": "- Three examples were at 2.16 and one at 2.18 before the migration.\n- Builds with LuaLaTeX (`render.ps1`) for the Bravura time signatures (template `\\timesig`); Bravura must be installed. `\\usepackage[OT1]{fontenc}` keeps the Times text fonts, so keep the source ASCII (write `'`, `` ` `` and `--`, not typed curly quotes or dashes)."
   },
   {
    "key": "Technique/FlamRelationshipsSixteenths",
@@ -3003,7 +3003,7 @@
     "technique"
    ],
    "path": "PDF/Technique/flamacue.pdf",
-   "notes": "- No sheet-specific deviations from the template."
+   "notes": "- No sheet-specific deviations from the template.\n- Builds with LuaLaTeX (`render.ps1`) for the Bravura time signatures (template `\\timesig`); Bravura must be installed. `\\usepackage[OT1]{fontenc}` keeps the Times text fonts, so keep the source ASCII (write `'`, `` ` `` and `--`, not typed curly quotes or dashes)."
   },
   {
    "key": "Technique/Flams",
