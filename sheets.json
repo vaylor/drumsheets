@@ -1423,8 +1423,8 @@
    "title": "Samba",
    "subtitle": "Brazilian – Fast",
    "className": "Latin",
-   "version": "1.0",
-   "updated": "2026-11-30",
+   "version": "1.1",
+   "updated": "2026-12-02",
    "tags": [
     "latin",
     "samba",
@@ -1434,7 +1434,7 @@
     "comping"
    ],
    "path": "PDF/Latin/samba.pdf",
-   "notes": "- Example files: `samba01.ly`–`samba11.ly` (the originals were `samba1.ly`…`samba11.ly`; one-digit names got a leading zero).\n- `samba-cuttime.ly` is the cut-time sign in ②'s side note; the 2/4 and 4/4 there use the `\\tsig` box stack (digits touch).\n- The Word file (same as the 2016 copy in `C:\\lilypond\\_archive\\drum sheets old\\LATIN`), its PNGs, the original `.ly` files and the archived 2016 PDF are in `_backup_20261130/`.\n- Tempo (♩ = 100–135) is an in-score `\\tempo` in ①.\n- Comping ideas ⑧–⑪ have a fixed `line-width = 3.4\\in` so the two grid rows line up.\n- Side notes are centered on the staff's middle line (raises measured with `sidealign.py`).\n- Every file forbids automatic line breaks (`NonMusicalPaperColumn.line-break-permission = ##f`)."
+   "notes": "- Example files: `samba01.ly`–`samba11.ly` (the originals were `samba1.ly`…`samba11.ly`; one-digit names got a leading zero).\n- `samba-cuttime.ly` is the cut-time sign in ②'s side note (`\\cuttime` lowers it 6.3pt so its centre matches the `\\tsig` stack and the capitals); the 2/4 and 4/4 there use the `\\tsig` box stack (digits touch).\n- The Word file (same as the 2016 copy in `C:\\lilypond\\_archive\\drum sheets old\\LATIN`), its PNGs, the original `.ly` files and the archived 2016 PDF are in `_backup_20261130/`.\n- Tempo (♩ = 100–135) is an in-score `\\tempo` in ①.\n- Comping ideas ⑧–⑪ have a fixed `line-width = 3.4\\in` so the two grid rows line up.\n- Side notes are centered on the staff's middle line (raises measured with `sidealign.py`).\n- Every file forbids automatic line breaks (`NonMusicalPaperColumn.line-break-permission = ##f`)."
   },
   {
    "key": "Latin/Simple Songo",
