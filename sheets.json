@@ -1056,8 +1056,8 @@
    "title": "Jazz Warmups",
    "subtitle": "",
    "className": "Jazz",
-   "version": "1.0",
-   "updated": "2026-11-28",
+   "version": "1.1",
+   "updated": "2026-12-02",
    "tags": [
     "ride-cymbal",
     "swing",
@@ -1068,7 +1068,7 @@
     "jazz"
    ],
    "path": "PDF/Jazz/warmupsp1.pdf",
-   "notes": "- The ride build-up is `p1a.ly`–`p1c.ly` in a three-column table; the Chapin exercises are `ex01.ly`–`ex12.ly` in two columns (1–6 left, 7–12 right).\n- `p1-abc.ly` is in the folder but not used by `warmupsp1.lytex`.\n- The local `macros-include.ly` is older than `_templates/source/macros-include.ly`; left as is."
+   "notes": "- The ride build-up is `p1a.ly`–`p1c.ly` in a three-column table; the Chapin exercises are `ex01.ly`–`ex12.ly` in two columns (1–6 left, 7–12 right).\n- `p1-abc.ly` is in the folder but not used by `warmupsp1.lytex`.\n- The local `macros-include.ly` is older than `_templates/source/macros-include.ly`; left as is, apart from the added `\\kp` foot-pattern macro (2026-12-02)."
   },
   {
    "key": "Jazz/Warmup Triplets",
