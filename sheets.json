@@ -1,5 +1,5 @@
 {
- "built": "2026-12-01",
+ "built": "2026-12-02",
  "repo": "vaylor/drumsheets",
  "sheets": [
   {
@@ -225,7 +225,7 @@
    "subtitle": "",
    "className": "Click",
    "version": "1.0",
-   "updated": "2026-09-04",
+   "updated": "2026-12-01",
    "tags": [
     "groove",
     "clave",
@@ -233,7 +233,7 @@
     "click"
    ],
    "path": "PDF/Click/bodiddley.pdf",
-   "notes": "- Example file names keep the original `bodiddly` spelling; do not rename without updating `bodiddley.lytex`.\n- Sheet uses `\\setlength{\\parskip}{1em}` (template default is 1.5em) and omits `\\vspace{2mm}` after headings so it fits one page.\n- Side-text tables use `p{4in} p{3.5in}` columns rather than the template's `p{3.65in} p{4in}`.\n- Pre-conversion files are in `_backup_20260904/`."
+   "notes": "- Example file names keep the original `bodiddly` spelling; do not rename without updating `bodiddley.lytex`.\n- Sheet uses `\\setlength{\\parskip}{1em}` (template default is 1.5em) and uses a 3pt break (`\\\\[3pt]`) after headings instead of `\\vspace{2mm}` so it fits one page.\n- Side-text tables use `p{4in} p{3.5in}` columns rather than the template's `p{3.65in} p{4in}`.\n- Pre-conversion files are in `_backup_20260904/`."
   },
   {
    "key": "Click/Click Feel",
