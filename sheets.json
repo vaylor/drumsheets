@@ -984,8 +984,8 @@
    "title": "Jazz Comping",
    "subtitle": "Triplets",
    "className": "Jazz",
-   "version": "1.0",
-   "updated": "2026-11-30",
+   "version": "1.1",
+   "updated": "2026-12-02",
    "tags": [
     "jazz",
     "comping",
@@ -995,7 +995,7 @@
     "reading"
    ],
    "path": "PDF/Jazz/compingtriplets.pdf",
-   "notes": "- Example files: `compingtrip01a.ly`–`compingtrip23b.ly` (originally `Triplets 01a.ly`…). The folder is still called `Triplets`; the sheet title is \"Jazz Comping – Triplets\" (Word file `JAZZ-Comping Triplets.docx`).\n- **Swapped files fixed:** the original `Triplets 02a.ly` held example ⑫ (its mark and notes) and `Triplets 12a.ly` held ②; likewise `07a`/`11a`. The Word PNGs (`Triplets 02a.png` = ②) and the 2016 PDF show the intended order, and the `b` files were already right, so the four `a` files were swapped back to match.\n- The Word file, its PNGs, the original `.ly` files and the archived 2016 PDF are in `_backup_20261130/`.\n- Same layout as `Jazz/Comping`: staff size 20, left column `line-width = 3.4\\in`, right 3.0in, one tabular per page, snare-only images raised 15.5pt so both staves of a row line up.\n- No tempo marking in the original.\n- Every file forbids automatic line breaks (`NonMusicalPaperColumn.line-break-permission = ##f`)."
+   "notes": "- Example files: `compingtrip01a.ly`–`compingtrip23b.ly` (originally `Triplets 01a.ly`…). The folder is still called `Triplets`; the sheet title is \"Jazz Comping – Triplets\" (Word file `JAZZ-Comping Triplets.docx`).\n- **Swapped files fixed:** the original `Triplets 02a.ly` held example ⑫ (its mark and notes) and `Triplets 12a.ly` held ②; likewise `07a`/`11a`. The Word PNGs (`Triplets 02a.png` = ②) and the 2016 PDF show the intended order, and the `b` files were already right, so the four `a` files were swapped back to match.\n- The Word file, its PNGs, the original `.ly` files and the archived 2016 PDF are in `_backup_20261130/`.\n- Same layout as `Jazz/Comping`: staff size 20, left column `line-width = 3.4\\in`, right 3.0in, one tabular per page, snare-only images raised 15.5pt so both staves of a row line up.\n- `macros-include.ly` has the same local additions as Quarter Note Triplets (`\\kp`, `\\tup`, `\\tupb`), so `_tools/sheet-status.py` warns \"Include files drifted (macros)\". That is expected.\n- No tempo marking in the original.\n- Every file forbids automatic line breaks (`NonMusicalPaperColumn.line-break-permission = ##f`)."
   },
   {
    "key": "Jazz/JazzCompingIn5ThreePage",
