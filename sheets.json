@@ -391,7 +391,7 @@
    "subtitle": "Styles",
    "className": "Click",
    "version": "1.0",
-   "updated": "2026-11-30",
+   "updated": "2026-12-01",
    "tags": [
     "click",
     "styles",
@@ -402,7 +402,7 @@
     "tempo"
    ],
    "path": "PDF/Click/clickstyles.pdf",
-   "notes": "- Example files: `clickstyles01.ly`–`clickstyles04.ly` (① – ④), all used.\n- The stacked time signatures (the \"Slow 6/8\" heading and \"2/4 : 6/8   4/4 : 12/8\" in the side note) were small images (`timesig *.png`) in the Word file. They are drawn with `\\tsig` / `\\tsigs` (bold digits in a one-column tabular), as in Click 6-8 Superimposition. The PNGs are only in the backup.\n- Tempos stay in the scores (`\\tempo 4=112`, `4.=54`, `4=180`, `4=104`); no paragraph mentions them.\n- The old `proportionalNotationDuration` spacing was removed, so the examples are a little narrower than in 2016.\n- The Word file, its PNGs and the original `.ly` files are in `_backup_20261130/`, with the archived 2016 PDF (`C:\\lilypond\\_archive\\drum sheets old\\CLICK`). They match the 2016 archive copies.\n- Layout: headings over each example with the notes beside it (`\\sidetext`), paragraph spacing 2em to spread the four styles over the page as in the original; one page, no page number in the footer.\n- Every file forbids automatic line breaks (`NonMusicalPaperColumn.line-break-permission = ##f`), as in the other Word conversions."
+   "notes": "- Example files: `clickstyles01.ly`–`clickstyles04.ly` (① – ④), all used.\n- The stacked time signatures (the \"Slow 6/8\" heading and \"2/4 : 6/8   4/4 : 12/8\" in the side note) were small images (`timesig *.png`) in the Word file. They are drawn with `\\tsig` / `\\tsigs` (bold digits touching, in an `\\offinterlineskip` `\\halign` box centred on the line with `\\vcenter`), as in Click 6-8 Superimposition. The PNGs are only in the backup.\n- Tempos stay in the scores (`\\tempo 4=112`, `4.=54`, `4=180`, `4=104`); no paragraph mentions them.\n- The old `proportionalNotationDuration` spacing was removed, so the examples are a little narrower than in 2016.\n- The Word file, its PNGs and the original `.ly` files are in `_backup_20261130/`, with the archived 2016 PDF (`C:\\lilypond\\_archive\\drum sheets old\\CLICK`). They match the 2016 archive copies.\n- Layout: headings over each example with the notes beside it (`\\sidetext`), paragraph spacing 2em to spread the four styles over the page as in the original; one page, no page number in the footer.\n- Every file forbids automatic line breaks (`NonMusicalPaperColumn.line-break-permission = ##f`), as in the other Word conversions."
   },
   {
    "key": "Click/Movable Click",
