@@ -1038,8 +1038,8 @@
    "title": "Jazz Warmups",
    "subtitle": "",
    "className": "Jazz",
-   "version": "1.0",
-   "updated": "2026-11-30",
+   "version": "1.1",
+   "updated": "2026-12-02",
    "tags": [
     "jazz",
     "warmups",
@@ -1049,7 +1049,7 @@
     "chapin"
    ],
    "path": "PDF/Jazz/jazzwarmups.pdf",
-   "notes": "- Example files: `warmups01.ly`–`warmups12.ly` (originally `Warmups 01.ly`…).\n- `Jazz/WarmupsP1` is a separate, later LaTeX version of this material (ride build-up plus the same twelve exercises on one page); kept as its own sheet (user rule: alternate versions stay as two sheets).\n- The Word file, its PNGs, the original `.ly` files and the archived 2016 PDF are in `_backup_20261130/`.\n- All examples `line-width = 3.4\\in` so the columns line up.\n- No tempo marking in the original.\n- Every file forbids automatic line breaks (`NonMusicalPaperColumn.line-break-permission = ##f`)."
+   "notes": "- Example files: `warmups01.ly`–`warmups12.ly` (originally `Warmups 01.ly`…).\n- `Jazz/WarmupsP1` is a separate, later LaTeX version of this material (ride build-up plus the same twelve exercises on one page); kept as its own sheet (user rule: alternate versions stay as two sheets).\n- `macros-include.ly` has a local `\\kp` foot-pattern macro, so `_tools/sheet-status.py` warns \"Include files drifted (macros)\". That is expected.\n- The Word file, its PNGs, the original `.ly` files and the archived 2016 PDF are in `_backup_20261130/`.\n- All examples `line-width = 3.4\\in` so the columns line up.\n- No tempo marking in the original.\n- Every file forbids automatic line breaks (`NonMusicalPaperColumn.line-break-permission = ##f`)."
   },
   {
    "key": "Jazz/WarmupsP1",
