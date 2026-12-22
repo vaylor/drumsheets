@@ -1,5 +1,5 @@
 {
- "built": "2026-12-03",
+ "built": "2026-12-22",
  "repo": "vaylor/drumsheets",
  "siteUrl": "https://esdrumsheets.com/",
  "sheets": [
@@ -208,7 +208,7 @@
    "subtitle": "",
    "className": "Chop Shop",
    "version": "1.1",
-   "updated": "2026-12-02",
+   "updated": "2026-12-21",
    "tags": [
     "triplets",
     "fills",
@@ -1617,7 +1617,7 @@
    "subtitle": "",
    "className": "Reading",
    "version": "1.0",
-   "updated": "2026-11-28",
+   "updated": "2026-12-21",
    "tags": [
     "theory",
     "reading",
@@ -1997,7 +1997,7 @@
    "subtitle": "",
    "className": "Roots Rock",
    "version": "1.0",
-   "updated": "2026-11-28",
+   "updated": "2026-12-21",
    "tags": [
     "butch-trucks",
     "odd-meter",
@@ -2401,7 +2401,7 @@
    "subtitle": "",
    "className": "Snare",
    "version": "1.0",
-   "updated": "2026-11-29",
+   "updated": "2026-12-21",
    "tags": [
     "snare-solo",
     "rudimental",
@@ -2443,7 +2443,7 @@
    "subtitle": "",
    "className": "Snare",
    "version": "1.0",
-   "updated": "2026-11-29",
+   "updated": "2026-12-21",
    "tags": [
     "snare-solo",
     "mixed-meter",
@@ -2456,7 +2456,7 @@
     "snare"
    ],
    "path": "PDF/Snare/maize.pdf",
-   "notes": "- The published _pdf/Snare/maize.pdf was re-rendered on 2025-10-06 and matches the source; the earlier publication date isn't in the repository history (the file predates the 2025-01-03 repo reset).\n- The solo's own setup lacked the shared global stem length (it used `\\qstem` per note, now redundant); nothing else differs, so no local setup block is needed.\n- The flams were a local bare `\\acciaccatura`; they now use the shared `\\flam` (grace stem length 5) and the render is visually identical.\n- `\\plain-drag` is the solo's own drag: two beamed grace notes without the grace-note stickings that the shared `\\drag` adds.\n- Local macros kept: roll counts `\\rV`, `\\rVI`, `\\rVII`, `\\rX`, `\\rXI`, `\\rXVII`. The `\\newSpacingSection` in line 4 stays in the music.\n- One page with the template spacing: `\\betweenLilyPondSystem` = `\\vspace{2mm}\\linebreak` and the template margins; the system breaks match the old PDF.\n- The `\\paper` block was dropped; `snare-include.ly` provides the page settings."
+   "notes": "- The published _pdf/Snare/maize.pdf was re-rendered on 2025-10-06 and matches the source; the earlier publication date isn't in the repository history (the file predates the 2025-01-03 repo reset).\n- The solo's own setup lacked the shared global stem length (it used `\\qstem` per note, now redundant); nothing else differs, so no local setup block is needed.\n- The flams were a local bare `\\acciaccatura`; they now use the shared `\\flam` (grace stem length 5) and the render is visually identical.\n- `\\plain-drag` is the solo's own drag: two beamed grace notes without the grace-note stickings that the shared `\\drag` adds.\n- Local macros kept: roll counts `\\rV`, `\\rVI`, `\\rVII`, `\\rX`, `\\rXI`, `\\rXVII`. The `\\newSpacingSection` in line 4 stays in the music.\n- One page: `\\betweenLilyPondSystem` sets a different space after each system so the staves are an even 24.5mm apart (re-measure if a dynamic or roll number is added), and the template margins; the system breaks match the old PDF.\n- The `\\paper` block was dropped; `snare-include.ly` provides the page settings."
   },
   {
    "key": "Snare/Marbles",
@@ -2782,7 +2782,7 @@
    "subtitle": "Single Stroke Four",
    "className": "Technique",
    "version": "1.1",
-   "updated": "2026-12-02",
+   "updated": "2026-12-21",
    "tags": [
     "four-stroke-ruffs",
     "single-stroke-four",
