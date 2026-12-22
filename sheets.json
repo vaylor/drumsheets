@@ -1997,7 +1997,7 @@
    "subtitle": "",
    "className": "Roots Rock",
    "version": "1.0",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "tags": [
     "butch-trucks",
     "odd-meter",
@@ -2007,7 +2007,7 @@
     "roots-rock"
    ],
    "path": "PDF/RootsRock/blackhearted.pdf",
-   "notes": "- Counting examples are `mm-a.ly`–`mm-c.ly`; groove examples are `bhw-1.ly`–`bhw7.ly` (note the inconsistent hyphens in `bhw-1.ly` and `bhw-5.ly`, which the `.lytex` references by those names).\n- The 2.16 counting examples used proportional spacing to make room for the count words. The migrated files use `\\textLengthOn` with `TextScript.extra-spacing-width = #'(-0.8 . 0.8)` instead, so the words set the note spacing.\n- `bhw-5.ly` (Bass Alone) sits under `\\vspace{-8mm}` to line up with Bass and Snare.\n- The local `macros-include.ly` is an older copy than the template (no `snrstem`/`cymstem` or stem-length tweaks, a different `pth` path, `acct` as a plain markup); left as is because the examples were engraved against it."
+   "notes": "- Counting examples are `mm-a.ly`–`mm-c.ly`; groove examples are `bhw-1.ly`–`bhw10.ly` (note the inconsistent hyphens in `bhw-1.ly` and `bhw-5.ly`, which the `.lytex` references by those names).\n- The 2.16 counting examples used proportional spacing to make room for the count words. The migrated files use `\\textLengthOn` with `TextScript.extra-spacing-width = #'(-0.8 . 0.8)` instead, so the words set the note spacing.\n- `bhw-5.ly` (Bass Alone) sits under `\\vspace{-8mm}` to line up with Bass and Snare.\n- The local `macros-include.ly` is an older copy than the template (no `snrstem`/`cymstem` or stem-length tweaks, a different `pth` path, `acct` as a plain markup); left as is because the examples were engraved against it."
   },
   {
    "key": "RootsRock/PickAGripe",
